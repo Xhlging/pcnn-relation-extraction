@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.npy
+models/*.pt
+models_macro/
+SemEval/train/npy/
+SemEval/dev/npy/
+SemEval/test/npy/
+SemEval/vector_50.txt
+SemEval/vocab.txt
+train_search.py
+plot_curve.py
+.DS_Store

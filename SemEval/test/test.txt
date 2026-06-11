@@ -1,0 +1,1517 @@
+e1	e2	audits	waste	the most common audits were about waste and recycling
+e1	e2	company	chairs	the company fabricates plastic chairs
+e1	e2	master	stick	the school master teaches the lesson with a stick
+e1	e2	influenza	virus	avian influenza is an infectious disease of birds caused by type a strains of the influenza virus
+e1	e2	ear	elephant	the ear of the african elephant is significantly larger--measuring 183 cm by 114 cm in the bush elephant
+e1	e2	hookup	users	skype, a free software, allows a hookup of multiple computer users to join in an online conference call without incurring any telephone costs
+e1	e2	names	space	nasa kepler mission sends names into space
+e1	e2	zoo	beasts	beneath this invocation there is a zoo of fearsome beasts, including several man-eaters, as well as sphinxes with lions' bodies and human heads
+e1	e2	outline	spirituality	this outline focuses on spirituality, esotericism, mysticism, religion and/or parapsychology
+e1	e2	bomb	suitcase	the bomb was in a suitcase loaded in frankfurt and transferred to the doomed boeing 747 in london
+e1	e2	software	company	i spent a year working for a software company to pay off my college loans
+e1	e2	sesame	oil	organic sesame oil has an anti-bacterial and anti imflammatory effect
+e1	e2	housing	developer	mileson has sold his humble abode to a housing developer
+e1	e2	effect	way	the same effect is achieved the traditional way, with a team of workers like keebler elves
+e1	e2	dramas	real events	he has built a formidable reputation writing powerful dramas for the stage and screen, based on real events or socially vital issues
+e1	e2	drawings	museums	he produces drawings and videos that have been shown in museums in europe and america
+e1	e2	steps	stairs	when i'm walking alone, i count the steps of the stairs, and i also guess approximately how many steps are left till i reach the next street
+e1	e2	blisters	herpes simplex virus	essentially, the blisters that appear in the mouth are caused by the herpes simplex virus type 1, hsv-1 for short
+e1	e2	circuit	converter	still further, the circuit comprises a digital adder and an analog-to-digital converter with an analog input connected to the output of the operational amplifier and a digital output connected to a first input of the digital adder
+e1	e2	camp	champions	dolf oehler, a leader in the leftist camp of heine champions since the 1970s, gathered a group of likeminded critics for this symposium
+e1	e2	pod	whales	a pod of sperm whales was beached on italy's southern coast and at least five died in what experts said was a rare and puzzling mass beaching for such a large species
+e1	e2	roundworms	parasite	roundworms or ascarids are caused by an intestinal parasite called toxocara canis
+e1	e2	treaty	rule	the treaty establishes a double majority rule for council decisions
+e1	e2	coins	plastic case	these coins are enclosed in a clear hard plastic case with a blue background that is packaged in a blue box
+e1	e2	space	drawer	by dividing the space in a kitchen drawer where you keep all your cooking utensils, you grouped items by size or purpose
+e1	e2	news programs	violence	news programs commented on the violence from the game and expressed worries on how it would affect the players' personalities
+e1	e2	narrative	interplay	the narrative comprises the interplay of two themes that are woven together as it criss-crosses back and forth between the life of nineteen year old greg kowalski's desire to become a firefighter and his heart-rending life growing up in saginaw michigan where he had to endure the physical and verbal abuse handed out by his appalling father
+e1	e2	room	canvases	the room was filled with huge jack-the-dripper canvases
+e1	e2	gulp	magpies	the gulp of magpies just left after a quick breakfast of peanuts and cookie crumbs
+e1	e2	convocation	scholars	the proposal was debated and enthusiastically endorsed in 2002 by a convocation of international scholars that included many prominent academics, among them scientists of the stature of the late h. curien, h. varmus, p. crutzen and j. sachs
+e1	e2	monkeys	enclosure	a group of monkeys who escaped from an enclosure at edinburgh zoo are one step from being caught
+e1	e2	vibrations	movement	traffic vibrations on the street outside had caused the movement of the light
+e1	e2	diamond	colliers	poodles of all types were the ideal circus dogs when not dyed pink and wearing diamond colliers in via veneto or maxim's
+e1	e2	red grape	wine	red grape wine is an alcoholic fruit drink of between 10 and 14% alcoholic strength
+e1	e2	committee	organisation	the committee is an integral part of our organisation
+e1	e2	clock	presentations	i have inserted a clock into the presentations
+e1	e2	family	features	the family constructed some tcu horned frog supporting snow features as well as just a really nice picture of an old fashioned light post
+e1	e2	method	combination	one simple method for clearing small clogs is to use a tried-and-true combination of baking soda and vinegar
+e1	e2	comments	readers	the following comments are provided by readers and are the sole responsiblity of the authors
+e1	e2	questions	press	ambassador sun shuzhong answered the questions from the local press after his visit to the memorial center in kigali on dec. 28, 2007
+e1	e2	children	exile	her children have gone into exile
+e1	e2	rebound	net	he put a rebound into an open net for his eighth goal
+e1	e2	student	application	the ubc graduate student spent his free time creating an application called colorsplash that lets people play with the colour in their digital photos
+e1	e2	back	chair	by 1715 the cabriole leg was in general use, and the back of the chair had started to become square in shape: no longer was it the characteristic tall and narrow feature of the previous century
+e1	e2	magazine	sport	the magazine was founded in order to keep athletes serving as soldiers informed about their sport back home
+e1	e2	defendant	custody	the defendant was released from custody on march 2, 2001
+e1	e2	castle	museum	the castle was inside a museum
+e1	e2	man	car	the man was carried into a waiting police car from coleraine times
+e1	e2	drawer	coffeemaker	bunn has recalled 35,600 single-cup pod brewers because the drawer of the coffeemaker opens unexpectedly during a brew cycle, posing a burn hazard to consumers
+e1	e2	chapter	importance	additionally, the chapter points out the importance of new employee orientation and lists some of the important things to cover during that process
+e1	e2	station	device	the monitoring station receives the signal through a communication device and the combined signal is processed to retrieve gps data
+e1	e2	book	beauty	the major theme of the book is the beauty of a dream
+e1	e2	studies	adults	eighteen studies were focused on older adults living at home
+e1	e2	diseases	gene mutations	the diseases are caused by gene mutations on the x chromosome
+e1	e2	response	ripple	the pretexts offered were laughable, and the response caused scarcely a ripple on the flood of commentary on washington's noble "efforts to spread democracy"
+e1	e2	mischief	rats	the state capital is a disgusting sewer and bruno is just one in the mischief of filthy rats that proliferate there
+e1	e2	cable network	science fiction tv shows	sci-fi channel is the cable network exclusively dedicated to offering classic science fiction tv shows and movies, as well as bold original programming
+e1	e2	stories	dance	the stories are narrated through dance
+e1	e2	joy	laughing	lisa took great joy from laughing, volunteering at school, taking pictures, chatting, the twins and vikings, playing softball and volleyball, and time at lake vermilion
+e1	e2	receiver	tone	the receiver was outputting the same tone to my deva 5
+e1	e2	samples	milking	milk samples were obtained from one milking of each cow
+e1	e2	asteroid	disaster	asteroid threatened earth with disaster
+e1	e2	farm	acres	in its early years the farm had forty acres, and was a productive subsistence farm with sheep being the primary source of income
+e1	e2	laptop	plastic bag	the laptop was inside a protective plastic bag made from ldpe number 4, which can be easily recycled
+e1	e2	tales	concerns	he weaves complex tales concerning the romantic concerns of happiness, love and sufferance
+e1	e2	company	home	after handsome renovations at various locales, the company has remodeled a church into a home
+e1	e2	camera	leaflet box	the hidden camera, found by a security guard, was hidden in a business card-sized leaflet box placed at an unmanned atm in tokyo's minato ward in early september
+e1	e2	organizations	resources	with our help, non-profit human service organizations effectively manage their resources and succeed in the modern era of human services
+e1	e2	coffle	asses	on the morning of the 16th we again set forward, accompanied by a coffle of fourteen asses, loaded with salt, bound for sansanding
+e1	e2	coloring	coat of arms	the coloring is derived from the grand duke's coat of arms
+e1	e2	city	rock and roll	we built this city on rock and roll
+e1	e2	hospitals	apparatus	hospitals today use a "blowby" apparatus for this purpose
+e1	e2	boots	box	the boots were in a box of stuff the boys picked up at the post office just before the curtain fell
+e1	e2	attractions	billboards	roadside attractions are frequently advertised with billboards to attract tourists
+e1	e2	design	wife	the design is by my wife, bianca
+e1	e2	circle	hooligans	his literary debut occured in 1919, when he joined esenin's small circle of "literary hooligans," the imaginists
+e1	e2	litter	rabbits	my rabbit just had a new litter of rabbits
+e1	e2	documents	strategies	these new documents point out a number of troubling strategies utilized by enron
+e1	e2	visit	strategy	our visit is part of the general strategy to engage the global community to benefit our economy, to enhance our national security and of course, to promote the welfare of our ofws -- the biggest community of which is right here in the kingdom of saudi arabia
+e1	e2	microbes	sickness	the presentation uses animation to show how germs and microbes cause sickness, and outlines simple preventive measures
+e1	e2	implications	publication	the possible implications were indicated in the first publication
+e1	e2	ale	mug	the ale poured slowly into a mug, at first all foam, then turning translucent before suddenly clarifying into a brilliant suds-topped amber
+e1	e2	wing	aircrafts	it was used mainly on scarff ring mounts, but was also fitted onto the top wing of fighter aircrafts, controlled by a bowden cable
+e1	e2	analysts	frequency	analysts assess distribution and changes in distribution over time by using frequency
+e1	e2	man	countries	the man was travelling into neighboring countries without a permission
+e1	e2	keeper	team	today it was proved camp is the third best keeper in the team
+e1	e2	high-wheelers	push-bike	the high-wheelers were descended from an early type of push-bike, without pedals
+e1	e2	line	geometry	a line is one of the basic terms in geometry
+e1	e2	pollution	cars	as a result, pollution from cars is causing serious health problems for americans
+e1	e2	molten core	river	molten core have been dropped into the river to investigate the conditions of the occurrence of a steam
+e1	e2	lithics	mountain ranges	the main origin of the metamorphic lithics is from the mountain ranges located in the north-western
+e1	e2	narrative	history	he has combined intelligent history with moving prose, creating an informative, inspiring narrative telling the history of a great people
+e1	e2	attributes	children	these attributes are inherited to their children
+e1	e2	pollen	basket	the bee carries pollen in a pollen basket back to the hive
+e1	e2	nurse	arm	a nurse grabs the patient by the arm and escorts her back to her bed
+e1	e2	person	content	simply taking something because it's there is unfair to the person who created the content, and whose rights come first
+e1	e2	thesis	book	this thesis was asserted in a book, written by the police chief of ocrb
+e1	e2	crew	breast	a busy crew behind the counter assembles the sandwiches with two pieces of fried chicken breast, which are beautifully battered
+e1	e2	rain	cancellation	rain caused cancellation of the event in 1877, so enforcement of the new law had to wait until 1878
+e1	e2	society	trends	professional education is inevitably concerned with the future directions of the profession, and technology and society magazine has published a number of articles about the implications for society of various trends and issues in engineering, computer science, and education
+e1	e2	website	articles	the website publishes analytical articles as well as advanced statistics and projections for individuals and teams
+e1	e2	cherry	wine	i got started on this project by reading jack keller's recipes for cherry wine
+e1	e2	wall	store	on the back wall of the store, beverages within the cooler pop thanks to led lighting, which also helps cut down on the store's energy costs
+e1	e2	body	bin	the body was in a bin, next to a dumpster, in a fenced-in area of the complex's parking lot
+e1	e2	congressman	party ticket	in 1952, when fidel ran for congressman on the ortodoxo party ticket, it was father who helped finance his campaign
+e1	e2	lobe	pancreas	tissues from the dorsal lobe of the pancreas of 8 starlings (sturnus vulgaris) were examined electron microscopically using conventionally prepared samples
+e1	e2	elephant	toes	the "listening" elephant catches the vibrations with its toes, behind which lie pads of acoustically sensitive fat
+e1	e2	bottle	marbles	you have a bottle with enough marbles in it to make one row across the bottom as it rolls down the track
+e1	e2	staff	employees	an initial staff of 5 yields a net saving of 1 employee, whereas an initial staff of 50 employees is reduced by 10
+e1	e2	order	friars	the order of friars minor capuchin (ofm cap) is an order of friars in the roman catholic church, the chief and only permanent offshoot of the franciscans
+e1	e2	nails	hand	musicians used their real nails of the right hand to pluck the strings
+e1	e2	oil	seed	the oil was extracted from crambe abyssinica seed cultivar belenzian cultivated in italy in 1992, using a new cold mechanical squeezing process
+e1	e2	samples	beaker	that measured moisture content of bagged samples inserted in a beaker of soil at various depths
+e1	e2	bottle	soda	the magician shows a bottle full of soda
+e1	e2	money	jar	worse, the family money was in a jar in the house and was also lost
+e1	e2	crash	attack	the deadly train crash was caused by terrorist attack
+e1	e2	wine	jeroboam	veuve clicquot's yellow label wine in a jeroboam is aged for up to 15 years
+e1	e2	work	end	construction work at the facility started at the end of 1980
+e1	e2	debate	roles	debate flourishes on the relative roles of the ancient greeks, mesopotamians and romans
+e1	e2	conditions	report	conditions at nottingham prison have been criticised in a new report
+e1	e2	animals	farm	the animals on this farm are contented, happy cattle
+e1	e2	sound	combination	she's the lead vocalist and has a sound that captures the listener with a combination of a british/scandinavian accent that's not lost in the mix
+e1	e2	coin	case	the coin was enclosed in a protective plastic case
+e1	e2	ethanol	factories	speculations on the causes behind the below capacity production of ethanol by the sugar factories in the state figured in the legislative council on tuesday
+e1	e2	chain	islands	the chain of hawaiian islands provides evidence that the pacific plate moves to the northwest
+e1	e2	investigations	evidence	these investigations provided statistical evidence for genuine moral concern for the poor
+e1	e2	damage	misuse	all the decking on the ramps need to be replaced (for the second time) because of the damage caused by the misuse of the facility
+e1	e2	fruit	seeds	a "green bean" which is actually a fruit with seeds inside
+e1	e2	enjoyment	programming	these types of scripts help visually impaired individuals to get more enjoyment from programming because the action on-screen is described for them
+e1	e2	technique	combination	the technique used for combination of information from the different subdetectors was presented during the tracking-pid-physics meeting
+e1	e2	migrations	deprivation	seasonal and nocturnal migrations cause sleep deprivation in diurnal swainson's thrush, catharus ustulatus
+e1	e2	stem	tree	in the stem of that tree is a cute little house
+e1	e2	time	machine	the time machine itself is a plain gray box, with a distinctive electronic "hum" created by overlaying the sounds of a mechanical grinder and a car engine, rather than a processed digital effect
+e1	e2	production	playwright	but few anticipated that a small-scale production by a young playwright could spark the violent confrontation that this weekend resulted in thousands of pounds worth of damage and clashes with riot police at birmingham repertory theatre
+e1	e2	tableau	room	a tableau like this one is placed inside the king's room and refers to court ceremonies
+e1	e2	strings	device	the following protocol is used for patients who do feel the strings of the device at the external cervical os
+e1	e2	cases	term	the article does a great job of tying the three procedural cases from last term with larger complex litigation issues
+e1	e2	lungs	ferrets	an increased expression of cyclin d1 was seen in our experiments in the lungs of the ferrets supplemented with high dose beta-carotene
+e1	e2	gerbil	threat	in this panel the gerbil runs away from the threat
+e1	e2	airstrike	explosions	the airstrike also resulted in several secondary explosions, leading marines at the site to suspect that the house may have contained homemade bombs
+e1	e2	keel	ship	the keel acts as the backbone of the ship
+e1	e2	barrages	energy	barrages make use of the potential energy in the difference in height (or head) between high and low tides
+e1	e2	conflict	wastewater	the third conflict has been caused by the highly polluted wastewater from the industrial park around the town of kemalpasha
+e1	e2	book	phases	the book takes into account various phases of the life of the muhammad
+e1	e2	spam	clients	he has just sent spam to the clients
+e1	e2	motives	trial	the prosecution seeks to enter motives into gibbs trial
+e1	e2	compeers	profession	todd was quite as much on a level with his compeers of the profession, in that country, as was marmaduke with his brethren on the bench
+e1	e2	citizen	battles	the new corporate citizen has landed into legal battles
+e1	e2	topics	song	several topics were related through song
+e1	e2	news	rights issues	we are happy to relay the news that the various rights issues have been resolved
+e1	e2	builder	cenotaphs	in the foreground a large upright stone, carved in roman capitals, still exhibits the name of a builder of mausoleums and cenotaphs
+e1	e2	song	band	it became the third song by the band to enter the top 5 of the uk singles chart
+e1	e2	leaves	street	these gardeners blew the leaves into the street
+e1	e2	stand	flamingos	there's a stand of pink flamingos just beyond the mudflats, where the brochure warns people not to venture
+e1	e2	news	agreement	i welcome the news that a comprehensive agreement on bananas has now been reached
+e1	e2	stem	plant	the stem of the plant is used for making mats for floor covering as well as decoration
+e1	e2	spreads	book	twelve double-page spreads from the book are enlarged and reproduced for hanging with the exhibit to illustrate some of the techniques used in the creation of the work in the exhibit
+e1	e2	heroes	movies	the heroes from our past movies are back and and they now have to compete in mortal kombat to save their friends from certain doom
+e1	e2	staff	people	our staff has approached many people for the product survey
+e1	e2	pilot	kit	for example, the photo at the top of the page shows a pilot's emergency kit with a watch type compass included
+e1	e2	church	steps	at the bottom of the church steps were three brown parishioners; two more were perched precariously on the railing of the deck
+e1	e2	report	agreement	i read the report from somalia on the agreement reached by faction leaders on the form of a future government that has been warmly welcomed
+e1	e2	article	difficulties	this article explains the speech and language difficulties pre-school children encounter and how parents and early years workers can help
+e1	e2	cartload	firewood	i used it to pay for a cartload of firewood i bought from a peasant
+e1	e2	discussion	violence	a panel discussion focusing on issues such as domestic violence and fearful relationships was held at the university of rio grande
+e1	e2	position	canon law	the position of the catholic church on the matter is defined in canon law
+e1	e2	photo	frame	we bought this photo frame for the mother in law and after putting pics on it i was so pleased with it i went back and bought another for my mum
+e1	e2	finger	can	a human finger was found in a can of menudo soup
+e1	e2	shipments	stock	the shipments have arrived into the stock
+e1	e2	doctor	sphygmomanometer	your doctor tells your blood pressure by using a sphygmomanometer, which is the instrument for measuring blood pressure
+e1	e2	wheelchairs	people	the wheelchair foundation donated wheelchairs to people with physical problems in hundred countries
+e1	e2	citizen	corporation	in the case of public corporations every citizen is a member of the corporation
+e1	e2	hostname	server	we sent the hostname to the primary server
+e1	e2	shell	rod	the shell encloses a rod having a nickel layer with a phosphorous content
+e1	e2	meeting	hour	the meeting started at the obscenely early hour of 8.30 am
+e1	e2	love	sculpture	the themes of love and gaiety were reflected in sculpture, as were elements of nature, curving lines and asymmetry
+e1	e2	meeting	trade	at a recent meeting on the thorny subject of the gas trade between russia and ukraine, russian prime minister vladimir putin said mrs tymoshenko was a woman with whom he could do business
+e1	e2	poem	worker	when victor hugo was shown a poem written by a worker, his embarrassed and patronizing response was "in your fine verse there is something more than fine verse.
+e1	e2	phalanx	lawyers	obama was adapting the tactic to further the bedrock american principle that everyone deserves a phalanx of lawyers
+e1	e2	drama series	team	desperados is a cbbc children's drama series following a wheelchair basketball team
+e1	e2	coffin	funeral	the boy's coffin is carried to the funeral by his uncles
+e1	e2	controversy	tickets	the shows were marred by some controversy in regard to tickets
+e1	e2	excursions	harbour	we sailed to neptune's grotto on one of the boat excursions from the harbour
+e1	e2	opening	cask	a latching device removably secures and sealingly engages a closure around an opening in a cask
+e1	e2	body	cart	there is a reward for information leading to the killer of a man whose dismembered body was found in a shopping cart
+e1	e2	souffle	clouds	white souffle of clouds were strolling along the sky
+e1	e2	bone	cell	bone is built up of many cell types and so far we have only investigated human osteoblasts
+e1	e2	money	envelopes	the money was stored in red envelopes with chinese writing
+e1	e2	cluster	computers	this machine is a cluster of 3240 computers, each with 40 processing cores and includes both amd and cell processors
+e1	e2	question	announcement	a question was raised in regard to the public announcement of the names of the three finalists
+e1	e2	collision	crashes	the collision resulted in two more crashes in the intersection, including a central concrete truck that was about to turn left onto college ave
+e1	e2	electricians	ohmmeters	after they finish wiring, electricians use ohmmeters, voltmeters, and oscilloscopes to measure the amount of electricity running through the system
+e1	e2	earphones	cord	these earphones have a short cord so as not to get tangled up or create drag while submerged in water
+e1	e2	pain	strains	a good neck support pillow can be used while you are sleeping to remedy the neck pain which has been caused by the stresses and strains of your daily routine
+e1	e2	yeast	beer	the yeast is an ingredient for making beer
+e1	e2	boat	harbour	as the boat sailed away from the harbour one of the crew felt increasingly uneasy about some of the signs he observed
+e1	e2	anecdotes	workers	personal anecdotes gathered in oral interviews with rural workers and their allies add a compelling human element to the book
+e1	e2	storm	town	a heavy storm is moving into the town
+e1	e2	stories	book	carolyn cooke's stories have been featured in the book
+e1	e2	committee	commission	a committee assists the commission with the implementation of the programme
+e1	e2	blazes	trail	the yellow blazes denote the trail
+e1	e2	damage	bullet	the damage caused by a bullet depends on the amount of energy which it transfers to the tissues
+e1	e2	musician	album	a musician who has written an album describing suicide bombers has said he is prepared to be imprisoned under new anti-terrorism legislation
+e1	e2	files	software	i'm importing old document files into the new software
+e1	e2	neuralgia	headache	neuralgia (tn) is the most common cause of chronic sinusitis headache
+e1	e2	concerns	cases	there are serious legal concerns in relation to cases of this kind and these are the factors we have to bear in mind when deciding what we publish or broadcast
+e1	e2	brick	mason	a brick mason is able to use these materials with hand tools and is able to mix the correct mortar to hold it all together
+e1	e2	aunt	care	my aunt has been put into care suffering with memory loss
+e1	e2	dishwasher	controls	this dishwasher has simple, straightforward electronic controls
+e1	e2	arm	patient	this test is performed with the patient sitting or standing and with the examiner holding the arm of the patient flexed to 90 degrees
+e1	e2	evacuation	war	although he initially returns to his wife and children, when they return from evacuation after the war, pavel now sees his wife as cloying and bourgeois
+e1	e2	pencil	point	palomino-kum long point pencil sharpener makes a long pencil point in 2 steps, first sharpening the wood and then precision sharpening the graphite point
+e1	e2	cadets	training	the cadets departed from training with smiles on their faces as they made the journey back to their schools
+e1	e2	text	material	the text handles all of this material well, integrating it into the flow of the argument
+e1	e2	couple	waters	a couple embraced next to vehicles piled up by flood waters in tlalnepantla, mexico
+e1	e2	air	mouthpiece	the air is blown into the mouthpiece
+e1	e2	associations	receiverships	condo associations are turning to receiverships to collect rent on foreclosed units
+e1	e2	crisis	boss	the first i heard of the crisis was from my boss
+e1	e2	scholarship	student	this scholarship was awarded to an outstanding student for recognizing her academic excellence
+e1	e2	damage	bombing	the current iraqi government is seeking financial compensation from israel for the damage caused by the bombing of the osirak nuclear reactor in 1981
+e1	e2	satisfaction	playing	as a guitarist i get so much satisfaction from the playing and performing of music
+e1	e2	team	team	the mccain team has hastily assembled a team of former bush white house aides to tutor the vice-presidential candidate
+e1	e2	potato	starch	potato starch tolerates higher temperatures than cornstarch when used as a thickener
+e1	e2	bottle	water	but the man had a bottle with water in it inside the bag, and it was not accidental
+e1	e2	congregation	plovers	a congregation of plovers is nesting in the field behind the church
+e1	e2	sensor	winding	the sensor has a coil winding in the shell of the cylinder
+e1	e2	body	coffin	the body that was removed for an autopsy was placed in a lead coffin, which was put inside a wooden case
+e1	e2	paper	discovery	his paper narrated the discovery chronologically
+e1	e2	husband	leg	her husband copes well with his handicap in using a wooden leg
+e1	e2	search	scales	the search for the coefficients started at the higher scales (lower frequency) since there were fewer wtmm at higher scales
+e1	e2	book	writer	an academic book has been reviewed by a fiction writer, who complained the book is "academic"
+e1	e2	handgrip	micrometer	the handgrip of the micrometer has a circumference of exactly 2 in., so that lateral movement of. 1 in. results in the expulsion of 0.005 ml. of fluid
+e1	e2	cylinder	engine	unit direct injection also injects fuel directly into the cylinder of the engine
+e1	e2	squirrel	group	a gray squirrel runs away from a group of mushrooms
+e1	e2	shoe	laces	my shoe laces stay tied all the time
+e1	e2	land	river	the land uprises from the river to the hills
+e1	e2	movement	moles	early and recent pictures had to be perfectly aligned, allowing them to track the movement of moles, wrinkles and other facial landmarks
+e1	e2	aunt	health	unfortunately, my aunt fell into bad health throughout the year
+e1	e2	hand	gestures	in 2006 we reported on a robotic hand that formed rock, paper, scissors gestures by reading a human subject's mind via an mri scanner
+e1	e2	plane crash	novel	a plane crash is the first event in that adventure novel
+e1	e2	fear	stab	finally, slone's fear of aids and the mental distress she suffered from this fear were caused by the needle stab
+e1	e2	reforms	changes	the majority of the announced reforms had to do with changes in allocation mechanisms
+e1	e2	commentator	obscenity	the outspoken cricket commentator's obscenity as south africa lost their sixth wicket was heard by listeners
+e1	e2	bag	secure locker	the bag was contained in a secure locker inside the security office
+e1	e2	topic	discussion	one topic that came up in the discussion with the audience was the future of news
+e1	e2	lychee	note	the lychee stuffed in the meat stirs the palate with a resonating note of citrus while the elusive taste of the lotus leaves fades
+e1	e2	scum	stripes	o'reilly drew yet more ire from think progress smear artists christy harvey and judd legum by pointing out an obvious truth, that the internet gives scum of various stripes support and encouragement by linking them up with like minded cretin
+e1	e2	brotherhood	kings	the boy ends up having to find a second and third pendant in order to save his family, following clues left by the followers of an ancient brotherhood of four forgotten british kings
+e1	e2	grasshoppers	burrow	it is used by the grasshoppers to force a burrow in the earth to receive the eggs
+e1	e2	sculpture	craftsmen	also, a small carved wooden sculpture of a rhinoceros was made by craftsmen in africa
+e1	e2	attacker	instrument	she had struggled violently with her attacker, who killed her with a blunt instrument
+e1	e2	plants	rooms	plants from the tissue culture laboratory were brought into plant growth rooms
+e1	e2	company	version	the company has mocked up a version of youtube built around the html5 video tag, playing mini-movies inside a browser sans plug-ins
+e1	e2	students	drawing	the students had decorated the blackboard with a drawing of a young woman and a bright yellow moon
+e1	e2	offers	catalog	the offers have been placed into our catalog
+e1	e2	body	bin	the body of 52-year-old patrick mccormack was hidden in a bin in the walk-in freezer at the back of a fish shop in galway after he was killed by a criminal associate
+e1	e2	export	company	this export company is involved in sourcing various manufacturing commodities and exporting these products to different countries around the world
+e1	e2	nuclear energy	pollution	even nuclear energy is among the causes of water pollution
+e1	e2	anger	abuse	sorace was unaware that her anger was caused by the abuse
+e1	e2	debt	stress	as people discovered that debt and overconsumption cause stress to families, the planet, and each of us, many turned instead to friends
+e1	e2	hall	arrangement	the hall has a 'vineyard-style' seating arrangement similar to that of walt disney hall, in los angeles; here the audience will be arrayed on raised terraces surrounding an orchestra platform
+e1	e2	advertising	selections	we use newspaper advertising primarily to inform customers about new selections available
+e1	e2	leaflet	qualities	therefore, we have made a new 8-page leaflet informing about all the qualities of our large range of pressure filters
+e1	e2	soldiers	camp	the newly recruited soldiers arrived to the training camp
+e1	e2	comment	mayor	the shrinkage debate suddenly gained prominence last month with a blunt comment by the acting mayor
+e1	e2	strike	death	the drone strike that resulted in the death of pakistan's most wanted terrorist is believed to be a result of deliberately planted false intelligence, sources in south waziristan have confirmed
+e1	e2	rig	drilling	nido petroleum hires rig for drilling
+e1	e2	album	singer	it is the final album completed by the singer and released in her lifetime
+e1	e2	money	safe	the money was locked in a safe on the premises, but it was on a timelock and would not have opened until 9am
+e1	e2	students	crops	students of mozambique planted the first crops
+e1	e2	jam	trucks	i realized then that the jam of trucks at the gate probably belonged to his young charges
+e1	e2	streaks	particles	the dramatic streaks we see in the sky are caused by particles that incinerate before they hit the ground
+e1	e2	changes	sub-committee	changes to the regulations have been discussed in cabinet sub-committee
+e1	e2	reflux	mouth	he removed the recurring acid reflux in the mouth
+e1	e2	bacteria	sickness	the drug has a low half-life that makes it ideal for killing of the susceptible bacteria responsible for sleeping sickness
+e1	e2	gun	box	she indicated to the deputy sheriff that a gun was in a box in her bedroom
+e1	e2	word	noun	technically an adjective, the word is derived from a noun meaning "force," "power," or "cause.
+e1	e2	cells	tissues	the cells migrated into the inflammatory tissues
+e1	e2	drove	hogs	this is a typical barnyard scene, showing the farmer feeding a drove of hogs
+e1	e2	men	store	three men spent the afternoon inside a record store listening to an obscure band
+e1	e2	farmer	tractor	the farmer ploughed the fields with this 2-piece farm tractor
+e1	e2	stroke	death	stroke is one of the leading causes of death, long-term disability, and hospital admission in the industrialized world
+e1	e2	newsletter	happenings	the newsletter is published once a fortnight to keep families informed on school happenings
+e1	e2	plant	storage unit	the plant grows from an underground storage unit called a corm
+e1	e2	defendant	affidavit	in march 1995 the defendant swore an affidavit in which he referred to sales of parts of the farm land and an offer for the wareham property
+e1	e2	flicker	candles	i still shiver as i remember trying to page through economics texts by the flicker from candles while clad in overcoat, scarf, and little knitted gloves with the fingertips cut off, in the 4 p.m
+e1	e2	director	company	the director of the company in its inaugural year was george ogilvie
+e1	e2	discomfort	braces	overall, discomfort from braces is typically short in duration and easily managed
+e1	e2	playwright	directions	the playwright creates tension using many stage directions
+e1	e2	community	positions	the community was eluded from positions of power as a result of a deal made by the sunni arab minority and the british "imperialists" who had carved iraq out of the moribund ottoman empire in the wake of world war i
+e1	e2	locomotive	train	the lead locomotive of the train had a video camera that recorded the view in front of the train
+e1	e2	body	suitcase	his body was in a suitcase which had been dumped in a duck pond
+e1	e2	ear	canal	after sound waves enter the outer ear, they travel through the ear canal and make their way to the middle ear
+e1	e2	crush	fans	beatles' peripatetic lifestyle, had quickly become a logistical necessity and a large part of the budget was reputedly spent avoiding the crush of fans
+e1	e2	members	gangs	six members of one of mexico's most active drug gangs, including someone accused of being the organization's bookkeeper, were arrested this week
+e1	e2	signal	sine	the produced signal sensitively departs from an ideal sine as the input angle approaches the extremes of the range
+e1	e2	pie	factory	pork farms is to close its bowyers pork pie factory in trowbridge by april 2008 with the loss of 400 jobs
+e1	e2	storms	losses	storms and earthquakes lead to the second-highest losses in insurance history
+e1	e2	app	newspaper	an app from local newspaper the manchester evening news has topped the uk palm pre app store sales chart in its first week of release
+e1	e2	laws	war	however, there are many universal humanitarian laws applying to war
+e1	e2	cross	site	the base in which it sits hides the damage which occurred when the cross was removed from its initial site on the long tan battlefield
+e1	e2	assembly	cover	a hinge assembly attaches a cover pivotally to a base of an electronic device and has a pivoting leaf and a stationary leaf
+e1	e2	line	aisle	the viewing line starts in the magic trick aisle
+e1	e2	fume	irritation	cobalt metal fume and dust cause irritation of the nose and throat
+e1	e2	flame	pyre	now a faint and lonely flame uprises from the pyre
+e1	e2	treadmill	space station	the stephen colbert treadmill has been installed in the international space station
+e1	e2	girl	boy	i can't help myself crying, especially when the girl went away from the boy in sadness during the boy was in hospital
+e1	e2	document	levels	the document established levels of voltage distortion acceptable to the distribution system
+e1	e2	concern	economy	there is great concern among voters over the economy
+e1	e2	artist	can	finally, the escape artist was put inside a locked milk can filled with water at the old town square in fort collins
+e1	e2	answer	trend	surely the answer grows partly from the 20th century's long strange trend toward treating children as a separate species
+e1	e2	areas	composition	the two central areas of controversy have to do with composition and titles
+e1	e2	nose	man	blood splattered his boots from the nose of the man
+e1	e2	shuttles	space	for 15 years, nasa's shuttles have journeyed into space
+e1	e2	valuables	safe	jewelry and other smaller valuables were locked in a safe or a closet with a deadbolt
+e1	e2	audience	kids	the cast is appealing because they connect with the audience of young kids and their parents
+e1	e2	congress	provinces	the venezuelan declaration of independence is a statement adopted by a congress of venezuelan provinces on july 5, 1811, through which venezuelans took the decisions of breaking away from the spanish crown, establish a new nation based on the premises of the equality of individuals, the abolition of censorship and a dedication to the freedom of expression
+e1	e2	sword	blade	another popular military blade was the hyup-do, a heavy, long sword with a curved blade
+e1	e2	range	diagram	this range has also been illustrated in the appended diagram
+e1	e2	dashboard	speedometer	the minimum number of gauges on a passenger car dashboard are the speedometer and the fuel gauge
+e1	e2	text	encyclopedia	eventually britannica put together a cd product with only the text from the encyclopedia on it
+e1	e2	information	employees	the u.s. transportation security administration (tsa) has lost a hard drive containing information about 100,000 former and current employees
+e1	e2	brotherhood	bruisers	to give the audience the most exciting show possible, this brotherhood of bruisers decides which headlocks to throw in, determines when to do so and discusses the use of various props such as plate-glass windows and staple guns
+e1	e2	devastation	waves	amateur video has been posted online that shows some of the devastation caused by the tsunami waves
+e1	e2	noise regulations	force	noise regulations have come into force
+e1	e2	design	architects	following an international contest for the city's design, a design by the chicago architects walter burley griffin and marion mahony griffin was selected
+e1	e2	oil	runoff	most oil polluting the oceans comes from runoff, rivers, small boats, not tanker spills
+e1	e2	design	student	in this same paper, a footnote mentioned an op-amp design by a student that turned out to be quite significant
+e1	e2	cancer	illness	cancer is the abnormal growth of cells that causes illness in the body
+e1	e2	server	cabinet	the size of the hole meant that when the server was put inside the cabinet it was dead easy to put the power and network wires through the hole
+e1	e2	jeans	topstitching	jeans have topstitching that is almost impossible to match
+e1	e2	company	fireman	american firehouse brewing supply, located in arlington/pantego, texas, is a company established by a fireman who has a love of home brewing quality beer
+e1	e2	fire	collision	the two trains caught fire after the collision and were burned
+e1	e2	joy	animals	seniors get much joy from animals
+e1	e2	mainmast	bark	the mainmast of the bark caught her on top of the pilot house, and capt. curler escaped by crawling out of the dow
+e1	e2	interview	next show	he assigned an interview with a presidential candidate to the next show
+e1	e2	skills	surgery	over the past decade, robotics has driven forward the concept of minimally invasive surgery, building on the skills developed in keyhole surgery and moving away from open-body operations
+e1	e2	dryer	wall	this dryer has a wall on one side, wall on the back, oil heater on the side and a water heater in front
+e1	e2	immigrant	port	an african immigrant arrives on board a rescue boat at the port of los cristianos on spain's canary island of tenerife october 17, 2008
+e1	e2	taxes	years	i owed some back taxes from pervious years
+e1	e2	girl	danger	as the young girl journeyed into unbelievable danger, she did not have the faintest clue that she alone was destined to win, or to lose, this more-than-mortal battle
+e1	e2	drug	brain	after the drug leaves the brain, the user may experience a "coke crash" that causes the user to feel depressed and irritabl
+e1	e2	phone	prototype stage	the new phone has been moved into prototype stage
+e1	e2	pollution	shipwreck	the pollution was caused by the shipwreck
+e1	e2	corridors	hospital	there were women in headscarves on the corridors of the hospital and men wearing traditional caps
+e1	e2	seminar	system	at the seminar, we gave an account of the current education system and teacher education environment in hong kong
+e1	e2	hailstorm	bullets	mosul's al-qaeda leader dies from carpal tunnel syndrome and a hailstorm of bullets - but mostly a hailstorm of bullets..
+e1	e2	symposium	physicians	for 31 years, the symposium has assembled international physicians and researchers from academic institutions and private organisations
+e1	e2	regulation	access	a new regulation governing the access to documents in the custody of national archives came into effect on the 26th of february 2003
+e1	e2	pollution	smog	air pollution causes smog and respiratory problems when breathed
+e1	e2	students	texts	he encourages students to read beyond the mandatory texts in order to prepare for his exam
+e1	e2	suitcase	cannabis	a woman is due to face court on drugs charges after police found a suitcase full of cannabis in her car near finley
+e1	e2	batter	balls	here a batter has mistakenly used his balls to hit the bat into the crowd, scoring a home run and extra casualties
+e1	e2	bed	oysters	a polypropylene net, attached to the bottom of the fluidized bed section, acted as a flow distributor and a support for the static bed of oysters
+e1	e2	kitchen	meal	there were no vegetarian entrees on the menu, but the kitchen quickly prepared a beautiful meal of 8 different steamed vegetables
+e1	e2	files	bust	a bundle of sensitive files linked to a massive police drugs bust have been found dumped in a skip
+e1	e2	body	phrase	the message body was comprised of the phrase "hey, check this out! "
+e1	e2	pandemic	infection	world aids day, observed december 1 each year, is dedicated to raising awareness of the aids pandemic caused by the spread of hiv infection
+e1	e2	journal	history	the journal takes an inter-disciplinary approach, examining the history, culture and theory of anarchism
+e1	e2	syndicate	investors	the buyer is a syndicate of european investors making their first investment in new zealand
+e1	e2	display	status	the display showing signal and battery status also incorporates feedback from machinery being operated
+e1	e2	chapter	attempts	one chapter of the book relates attempts made by the us to establish a similar alliance with yemen
+e1	e2	character	producers	actually, he is a cartoon character devised by the two producers to serve their blistering cocktail of dancehall reggae, hip-hop and electro
+e1	e2	benchmarking	sources	there are people who have learnt about benchmarking from a range of sources, most notably practitioner-oriented literature, networking, and reflections on their own practice
+e1	e2	car	clutch	this car still has the original shocks, brakes, clutch, battery, and starts and goes every day even in minnesota's bitter cold
+e1	e2	fistful	expectations	i came here with a fistful of expectations only to have them scattered by the brutal wind of chinggis
+e1	e2	cache	goods	stroker serpentine alerted me to a very messy situation this evening involving a huge cache of stolen goods
+e1	e2	hardwire	brain	a psi-comp implant hardwire has been put into the human brain
+e1	e2	fairy tale	giant	the fairy tale describes a giant with a pair of magic boots that allow the wearer to cover seven leagues in one stride
+e1	e2	table	data	this table serves as an example of the data and observations routinely collected in the horner rootstock trial
+e1	e2	bar	steel	a solid round bar, 32" long, is constructed from ductile steel (syt=60 ksi, g=11.5 x 106 psi)
+e1	e2	manor	smallholdings	in the days before the democratic reform, the manor had included twenty-two smallholdings, six lots of grassland and farmland covering some 8600 mu (1414.45 acres)
+e1	e2	index	package	the author index was generated using the latex authorindex package
+e1	e2	fear	darkness	in the last couple of years i have been working with my fear from darkness
+e1	e2	tract	liturgical practices	patriarch cerularius eventually wrote a tract against the western liturgical practices
+e1	e2	man	thumb	he noticed a speck of blood on the man's thumb and what he thought were several corresponding drops on the driver's door of the truck
+e1	e2	data	warehouse	a data warehouse is a place where data is stored for archival purposes
+e1	e2	growth	area	the city of chicago lost 725000 residents between 1950 and 2000, yet 82 percent of the suburban growth was from outside the metropolitan area
+e1	e2	name	goddess	the name sedna is from an inuit goddess of the ocean
+e1	e2	tsunami	earthquake	a large tsunami triggered by the earthquake spread outward from off the sumatran coast
+e1	e2	switch	light	but even as she fumbled impatiently for the switch of the electric light, she knew that the voice had not come from the bed on the further side of the room
+e1	e2	tape recorder	cabinet	the tape recorder was in a cabinet outside the cab of the engine
+e1	e2	worker	plank	construction worker carrying a wooden plank on his shoulder
+e1	e2	mail	city	mail was delivered from the city once each week
+e1	e2	painter	self-portrait	the new pencil and graphite drawing is the painter's first self-portrait in 35 years and took six years to complete
+e1	e2	grove	redwoods	despite this defeat, armstrong continued to work and plan toward the realization of his dream, the preservation of his beloved grove of redwoods
+e1	e2	grain	drink	cooking and fermenting the grain produced a tasty nutritious drink which stored well
+e1	e2	agreements	diversion	lopez and espinoza took plea agreements that resulted in diversion -- the completion of requirements such as community service and a fine during a probation period that ended with a clean slate and no conviction
+e1	e2	suitcase	books	he'd brought a suitcase full of books with him and set it out on the sidewalk in front of the library, out of the way of pedestrians, but in plain view of potential customer
+e1	e2	notes	telephone call	you have been asked to make notes about a telephone call left by a colleague in the german office of the bank
+e1	e2	baboons	parties	the baboons have formed themselves into raiding parties and frequently descend on the village
+e1	e2	clutch	mechanics	down one wall was a series of blueprints, to which the clutch of mechanics around each car constantly referred
+e1	e2	committee	vultures	but, after a few weeks of lying low, mr moi returned to the limelight like a cowboy on horseback, shooting criticisms to the narc administration over its handling of a number of projects, including the free primary education programme, which is now under threat from a committee of thieving vultures
+e1	e2	money	chest	they took all the money that was in the chest in an upper room; it consisted of hard money and was contained in bags
+e1	e2	northeast	contention	the northeast was the source of contention between these various rivaling groups
+e1	e2	couple	accounts	the estranged couple transferred funds into these accounts from their own personal accounts
+e1	e2	recipe	safe	the closely guarded raffles recipe was locked in a safe that still remains onsite today
+e1	e2	recessions	excess demand	recessions are caused by an excess demand for money combined with rational downward price rigidity
+e1	e2	guy	story	it was terrific having lagravenese aboard, because he was the guy who thought up the whole story, and to ask his opinion was very valuable
+e1	e2	questions	aspects	questions on various aspects of the study were raised and discussed
+e1	e2	male	pit	each day during the breeding season, the male digs a pit into his mound and sticks his head in
+e1	e2	audience	readers	some articles are written for the widest audience of general readers
+e1	e2	recession	collapse	in the present recession, which has been triggered by a collapse in land prices, land-value taxation would reverse the collapse - not by re-inflating a temporary speculative bubble, but by inducing investment in infrastructure that permanently enhances the utility of the land
+e1	e2	punks	objects	the punks carefully chose objects to be used in a nihilistic approach to style
+e1	e2	character	literature	the other great character from arabic literature sinbad is from the tales
+e1	e2	bourbon	barrel	the bourbon was removed from its original barrel and re-barreled december 12, 2001
+e1	e2	heads	ferrets	the manifold was constructed so that the heads of the ferrets protrude into the stream of mixed air and smoke flowing through the manifold
+e1	e2	researcher	categories	at other times, the researcher approached the data with predetermined categories in mind
+e1	e2	money	bag	the money was hidden in his bag and in his underwear
+e1	e2	suffering	bomb	hiroshima has rejected the demands of some citizens and victims groups that the newly renovated museum include an exhibition on japan's "aggressive role" in world war ii, alongside the gruesome displays of the suffering and devastation caused by the bomb
+e1	e2	child	outlet	a man threw a child into an outlet
+e1	e2	powder	canteen cup	i poured some powder into a canteen cup and found that the cocoa was mixed with sugar granules
+e1	e2	rapper	song	the 23-year-old rapper has recently completed a song with the hip-hop superstar and announced it would appear on his debut lp thank me later
+e1	e2	problems	policy	many problems have ensued from the new policy, most of them unforeseen and based on ethnic differences
+e1	e2	moisture	stack	be sure and always stack on an elevated stack pad so the moisture runs away from the stack
+e1	e2	bacteria	pneumonia	the bacteria is the cause of pneumonia, including common uses, side effects, interactions and risks
+e1	e2	show	slot	the show was pulled from its original christmas/new year slot because of the tsunami, and to be honest it really should have stayed pulled
+e1	e2	seniors	data	'wellness' tracker lures seniors to a data driven lifestyle
+e1	e2	side	station	the north side of the street accommodated a gas station on the corner
+e1	e2	photos	friend	on the mantel in our living room was a handmade book of photos done by a friend who is a professional photographer
+e1	e2	specimens	jar	he rolled up towel and dump specimens into the pint jar
+e1	e2	water	lakes	the ongoing drought means that there is little water flowing into the lakes
+e1	e2	insulin	pancreas	when the blood glucose levels are lowered, the insulin release from the pancreas is turned down
+e1	e2	child	basket	in this grotto the boy was also born, and exposed; the mother leaves the child behind in a woven basket
+e1	e2	caterpillars	disease	merlin lindeman (animal sciences) then pooled their expertise to show that the caterpillars caused the disease
+e1	e2	glass-blower	vase	mouth blown by a glass-blower, each vase is slightly different
+e1	e2	proposals	speech	mccain's proposals were outlined in a speech made at the prestigious carnegie mellon university
+e1	e2	films	filmmakers	ten short films, both single and double screen, reap audio-visual crops from the fertile soil of the filmmakers' florid imaginations
+e1	e2	vaccine	maker	crucell, a dutch vaccine and biopharmaceuticals maker, said yesterday that it was in friendly but early-stage talks over a potential takeover
+e1	e2	complexity	mix	you have added complexity into the mix by not having the proxy server and media server together
+e1	e2	family	child	the rural european 'stem family', or extended family, consisting of parents and one married child who would eventually inherit the family property
+e1	e2	perturbations	moon	the thin f ring on the left of the image shows the perturbations caused by the moon prometheus
+e1	e2	editor	interface	thinkcascade is a css editor that uses a spreadsheet like interface
+e1	e2	ice cream	cup	last time we got ice cream that was in a cup and didn't fall over
+e1	e2	crisis	jobless rate	a recent book by carmen m. reinhart and kenneth s. rogoff, two economists, found that over the last century the typical crisis had caused the jobless rate in the country where it occurred to rise for almost five years
+e1	e2	staff	tools	once the data is collected, an emissions inventory is completed by staff using calculation tools from the ghg protocol
+e1	e2	workers	port	chinese construction workers build the port at hambantota that analysts believe will become a base for its navy
+e1	e2	maid	balcony	the ethiopian maid fell from the balcony yesterd
+e1	e2	books	transformation	he is the author of eight books which have charted the transformation of europe over the last quarter-century
+e1	e2	story	boy	the story portrays a boy who encounters a young woman whom he must serve
+e1	e2	server	identifier	the server identifies the exam using the identifier and retrieves the corresponding template
+e1	e2	concrete	piers	the workers poured concrete into the three new stepped piers
+e1	e2	soldiers	battles	the commander has dragged soldiers into unnecessary battles
+e1	e2	mast	ship	the bottom section of the mast has been mounted onto the ship
+e1	e2	pride	lions	eight british tourists are suing a south african safari park after they became trapped by a pride of wild lions when their tour vehicle overturned
+e1	e2	theory	journalists	it also caused a conspiracy theory to sprout from the fertile imaginations of the world's paranoid independent investigative journalists
+e1	e2	array	responder	the users sent an array to the responder
+e1	e2	cat	paw	merchants often have a small statue of a cat with its paw raised in their store window
+e1	e2	bench	aldermen	and one third of the bench of aldermen is exclusively composed of men, which explains the on average lower share of female aldermen than female local councillors
+e1	e2	biographer	minutiae	in a poetic series of alternately charming, dry and sometimes tragic aphorisms the biographer constructs a personality from minutiae
+e1	e2	chains	bags	the seven chains have given away a total of 5.6 billion single-use bags in the past year
+e1	e2	gun	safe	they left one weapon, a gun that was locked in a safe, and have since returned two others
+e1	e2	helve	hammer	the grip 1 is fitted over a rear part of a core 6 of the helve of the hammer
+e1	e2	nails	hand	the nails of the right hand are easily cut with scissors made for cutting the nails of the left hand
+e1	e2	profiles	teachers	the senior profiles are used by teachers in order to help them write a more informed letter of recommendation
+e1	e2	corruption	utilities	we have recently determined the corruption was (ironically) triggered by the smart utilities
+e1	e2	launcher	system	the launcher receives the balls through a similar belt system leading up the neck of the robot from the ground
+e1	e2	number	mathematicians	the use of mathematical models and numerical techniques is a practice employed by a growing number of applied mathematicians working on applications in finance
+e1	e2	evening	courage	our whole evening was centered on the topic of courage
+e1	e2	twisters	creations	twisters generally fill their creations with a gas other than helium, as these designs will not usually float anyway
+e1	e2	creatures	scare	the life-like creatures caused a real scare on the set when a 44-foot spinosaurus malfunctioned and began slamming its head against a prop plane
+e1	e2	film	economy	this documentary film reveals a shocking insight into the jamaican economy and everyday life
+e1	e2	gunnel	boat	this invention relates to a mooring fender apparatus, particular an apparatus to protect the gunnel and rub rail of a boat
+e1	e2	word	root	going much much farther back, ultimately the word descended from the indo-european root
+e1	e2	pork butt	crock pot	a fresh pork butt is cooked slowly in a crock pot instead of being cooked in the traditional pit
+e1	e2	paper	thesis	this paper is constructed from a portion of a thesis presented by edward w. shand, june, 1930, for the degree of doctor of philosophy at new york university
+e1	e2	girls	bottles	the girls drank the vodka out of plastic water bottles
+e1	e2	capuchins	knives	during experiments in captivity, capuchins have made flint knives after banging a piece of flint against the floor until it broke
+e1	e2	ban	debate	the ban caused a widespread debate, largely on the internet, in which rabbis and scholars from around the world participated
+e1	e2	chapter	impact	the focus of the chapter is the impact of diversification on the performance of pe funds
+e1	e2	music	lives	from the ancient times, music documented the lives of the people and was widely patronized by the rulers
+e1	e2	report	activities	the commission has published an annual report giving a summary of committee activities during the previous year
+e1	e2	guests	wedding	the guests arrived to the wedding on time
+e1	e2	needs	society	urgent needs are approaching the society, which requires dynamic changes
+e1	e2	name	series	the name mirumo was derived from a cartoon series
+e1	e2	belt	asteroids	ceres is the largest known asteroid at approximately 950 km (590 miles) in diameter, and it lies in the belt of asteroids between mars and jupiter
+e1	e2	experience	blend	a really enjoyable drinking experience ensued from this red blend from this boutique winery from the cowra area of central western nsw
+e1	e2	sunlight	fatigue	use outdoor where sunlight and glare cause eye strain and fatigue
+e1	e2	damage	collision	police investigators later found brake discs on the car were broken, though experts from the italian car manufacturers insist the damage was caused by the collision and the car had been in perfect condition
+e1	e2	statutes	policy	typically, statutes declare policy
+e1	e2	dopamine	depression	as a result, the brain is depleted of dopamine, which causes the severe depression after the cocaine has dissipated
+e1	e2	kingdom	areas	the kingdom comprises four topographical and climatic areas, which vary from 400 to 1800 metres above sea level
+e1	e2	railing	bridge	first we measured from the railing of the bridge to the surface of the stream
+e1	e2	referee	game	a referee, or on-ice official, is responsible for enforcing the rules during a game
+e1	e2	squatters	building	the squatters have moved into the building
+e1	e2	farm	greenhouses	as of 2010 the farm has two large greenhouses and one field tunnel and cultivates about 6 acres of vegetables
+e1	e2	compound	tube	the researchers placed the compound in a tube, which then was put inside a magnet
+e1	e2	project	standard	a project to regulate the standard of private rental properties in dumfries and galloway looks set to close
+e1	e2	turbines	electricity	these wind turbines generate electricity from naturally occurring wind
+e1	e2	pit	snakes	in the 2006 robin hood series, robin at one point is lowered into a pit of poisonous snakes
+e1	e2	suffering	exploitation	aware of the suffering caused by exploitation, social injustice, stealing, and oppression, i am committed to cultivate loving kindness and learn ways to work for the well-being of people, animals, plants, and minerals
+e1	e2	formalism	literature	he then maps the development of anglo-american formalism from modernist literature to the american and british academies
+e1	e2	body	drum	her decomposed body was found in a drum in a lake elsinore field
+e1	e2	neighbour	fence	my neighbour has erected a fence and it has been built on our land, not on the boundary
+e1	e2	mechanism	magnet	the magnetic mechanism is composed of a rotatably seated permanent magnet which can be swiveled or rotated into alignment with the actual throughput channel for the developer mix
+e1	e2	results	films	the results have been documented in two films
+e1	e2	cold	germs	from banishing cold and flu germs to preventing foodborne illnesses, frequent hand-washing is one of the smartest preventive habits you can adopt
+e1	e2	neologisms	literature	many neologisms have come from popular literature and tend to appear in different forms
+e1	e2	body	suitcase	the two-year-old's body was in a suitcase found floating in a pond by local children
+e1	e2	helicopters	rotors	our horses soon get used to it, the only things they really don't seem to like are the helicopters with rotors front and back
+e1	e2	responses	presidents	responses were obtained from 310 presidents provosts and 1293 deans
+e1	e2	story	students	a publicly shared web 2.0 story, created by students for a class, afterward becomes something that other students can explore
+e1	e2	bark	phloem	the outer bark composed of dead phloem alternating with bands of cork is called, technically, rhytidome
+e1	e2	setup	chimney	the setup was put inside a chimney in order to enhance the natural convection cooling
+e1	e2	bulletin	project	the bulletin informed key persons and opinion leaders about the project, its background, objectives, activities, and results
+e1	e2	book	geographical theory	the book introduces modern geographical theory in an accessible format and reflects the changing nature of the subject
+e1	e2	journalist	office	a western journalist took an assignment from his newspaper's office for visiting pakistan and filing exclusive reports on the current nuclear issue
+e1	e2	valley	wines	the valley is france's largest producer of sparkling wines outside of the champagne region
+e1	e2	sergeant	army	the salary of a sergeant in the army for an experience of 2 years or less is $19504.80, after 10 years it is $26841.60
+e1	e2	weather report	storm conditions	the weather report informed me about the high wind storm conditions that was already in place
+e1	e2	soldier	message	one soldier was brutally frank in a message posted on a website last week
+e1	e2	duo	songs	in another two short sessions, the duo produced six or seven songs, two of which just didn't fit the mood of the album
+e1	e2	electronic engineer	embedded software	at my work, an electronic engineer has migrated into embedded software
+e1	e2	software	company	roni music is a software company with an emphasis on powerful music software
+e1	e2	blackberry	syrup	first you feel the fire of vodka, but sweetish and then the blackberry syrup neutrolizes all the alcohol, the last touch is the coffee taste of kahlua
+e1	e2	pocket	trousers	i kept it in a pocket in my trousers and, day after day, used it more frequently, and with more pleasure
+e1	e2	foot	nails	i bought him his meds and cut his foot nails first before we headed to the hospital
+e1	e2	ferret	paw	the lure is a treat that is held in the owners hand, and the ferret lifts its paw to try to get to the treat
+e1	e2	sister	cradle	my baby sister was lying asleep in a cradle next to my mom's bed
+e1	e2	farrow	piglets	so they mate with boars every year and give birth to a litter, no, a farrow of piglets
+e1	e2	department	store	in the footwear department of the store, socks and other accessories needed to be displayed in an area close to the shoes, boots and sandals, yet also be unobtrusive
+e1	e2	chain	saws	several major manufacturers of chain saws claim to have invented the first chain saw and all their claims point to the 1920s
+e1	e2	election	appointment	the election was caused by the appointment of donald sumner, formerly conservative mp for orpington, to be a county court judge
+e1	e2	fever	immunizations	this was our first day back volunteering there but he wasn't feeling good, had a fever from immunizations
+e1	e2	busloads	contention	eight busloads ran into contention
+e1	e2	mother	sweater	i was very lucky to have my friend from ballet knit a baby blanket for my daughter and my friend's mother from austria knit a baby sweater
+e1	e2	remuda	horses	in 1874 captain john t. lytle and several cowboys left south texas with 3500 head of longhorn cattle and a remuda of saddle horses
+e1	e2	plague	locusts	the western region of mauritania is the scene of a serious plague of desert locusts
+e1	e2	taxation	government	he sees taxation as a central instrument for the government (over and above revenue raising) especially for re-distribution of wealth
+e1	e2	wind	draft	i found that the wind swirling around from the back, in between the front seats, caused a draft on the driver and passenger's necks
+e1	e2	honey	bottle	i also enjoyed the fact that the honey was in a bottle rather than those little packages that are almost impossible to open and make a huge mess once you manage to do so
+e1	e2	acidity	carbon dioxide	the acidity is caused by the gradual buildup of carbon dioxide (co2) in the atmosphere, dissolving into the oceans
+e1	e2	expansion	movements	the european colonial expansion to the americas resulted in massive population movements from the old world to the new world
+e1	e2	author	devil	the author identifies the piper with the devil
+e1	e2	law-maker	horse	the law-maker narrowly escaped by fleeing from his house on a horse
+e1	e2	bar	injector	when the loading time was completed, the sliding bar of the injector was displaced manually to the other resting position (dashed area)
+e1	e2	troops	areas	cambodian troops arrived to areas in chad, central african republic where us forces had settled already
+e1	e2	tea	mug	the tea was in a mug my husband, larry, had ordered from some company online
+e1	e2	harras	horses	a while ago i was walking along the nibenay basin when i stumbled upon a harras of wild horses
+e1	e2	raft	ducks	on the way in we saw a big raft of eider ducks and there were some tiny babies with them
+e1	e2	people	hunger	another 40 million people have been pushed into hunger this year
+e1	e2	clothing	hamper	he grabbed and put all dirty clothing in a hamper
+e1	e2	anecdote	band	each recipe features an anecdote by a band that performed via the hope collective, a popular punk booking collective in dublin
+e1	e2	writer	ink	the writer has a 'bottle of ink, a pen and a blotter'
+e1	e2	city	station	the city has constructed some tourism facilities and a new police station in the showcase area, but no new houses are to be built here
+e1	e2	exploration	waters	the ocean exploration is now moving into deeper waters
+e1	e2	infectious diseases	parasites	infectious diseases or communicable diseases are caused by bacteria, viruses, and parasites
+e1	e2	proposals	conference	proposals to simplify the university admissions process have been outlined at a conference of secondary school head teachers
+e1	e2	roof	carpenter	during the reign of king richard ii, this was replaced by a hammerbeam roof by the royal carpenter hugh herland, "the greatest creation of medieval timber architecture"
+e1	e2	trials	day	the football club has rescheduled the trials to the next day due to recent wet weather
+e1	e2	lesson	predominant	the second lesson points to the predominant role of quality over quantity
+e1	e2	journalists	discussion	many times, journalists become the topic for discussion among political party supporters at press conferences
+e1	e2	women	sheep	women improve lives of their families with the help of a few sheep
+e1	e2	report	societal impacts	the report provides a full account of the societal impacts of car production
+e1	e2	interaction	layers	on this basis, the vibronically coupled cd bands of lutein diacetate are attributed to an excitonic interaction arose from the twisted nematic layers
+e1	e2	narration	description	the editors have inserted narration into the description
+e1	e2	blood	clot	a blood clot is a normal reaction of the body that occurs if a blood vessel is injured
+e1	e2	injuries	fireworks	a third of the injuries are caused by illegally obtained fireworks, and burns account for half the injuries
+e1	e2	weather	front pages	the weather is still the main talking point on the front pages
+e1	e2	bottle	formula	i wanted to breastfeed him when he was hungry and i noticed that he wasn't approving of my breast, so i gave him a bottle with formula in it
+e1	e2	bomb	radio-cassette player	the bomb was hidden in a toshiba radio-cassette player which in turn, was inside a brown samsonite suitcase
+e1	e2	key	safe	only i had a key to that door, the door was unlocked earlier, the key was locked in a safe and only i had access to the key
+e1	e2	philosopher	breakdown	peter gast "corrected" nietzsche's writings even after the philosopher's breakdown and so without his approval
+e1	e2	flapper	amplifier	the flapper of the first stage hydraulic amplifier is rigidly attached to the midpoint of the armature flapper
+e1	e2	threat	television	in addition to the threat from cable television, analog terrestrial television is now also subject to competition from satellite television and distribution of video and film content over the internet
+e1	e2	citations	book	access to the citations contained in the book is rather difficult
+e1	e2	alcohol	suicide	alcohol and drugs directly cause suicide by significantly diminishing the reasoning of the person at the time of the suicide
+e1	e2	dependencies	filters	extending ninject injects dependencies into action filters
+e1	e2	disturbances	erosion	windmills kill birds and bats, while soil disturbances required to build solar and wind arrays lead to soil erosion
+e1	e2	think tank	issues	the boyd group is a british based, independent think tank considering issues relating to animal testing
+e1	e2	group	scholarships	the seattle women's group distributes a number of small scholarships for single mothers who want to go to college
+e1	e2	policeman	police force	as late as the 1950s, for example, only one mexican served as a policeman in the entire chicago police force
+e1	e2	science	lives	science is part of our daily lives: all day, every day, everywhere we go
+e1	e2	citation	books	and the citation from whelpton's books was listed first in the assortment of quotations specifically characterized as "comparatively modest"
+e1	e2	birds	eyes	birds with eyes on the sides of their heads have a wide visual field, while birds with eyes on the front of their heads, such as owls, have binocular vision
+e1	e2	scientists	map	patterson and a half-dozen scientists from several institutions compiled the global map using images from nasa's historic voyager and galileo missions
+e1	e2	wife	movement	the vp's wife was a member of a succession movement
+e1	e2	man	list	a man drew up a hit list before shooting ten people dead
+e1	e2	cutter	do-it-yourselfer	for straight cuts, a tile cutter is the best tool for a do-it-yourselfer
+e1	e2	gelatin	animal	kosher indicates that the gelatin is derived from an animal that is mercifully slaughtered according to the laws of kashruth
+e1	e2	shop	method	the shop has since "fixed" the problem with a method of their own (with approval from fsa apparently) and i have the cranks on my bike ready to use
+e1	e2	drug	bottle	the drug was in a bottle that was not prescribed to her
+e1	e2	promises	leaders	rogge conceded that perhaps the committee had been naive in accepting the promises made by chinese leaders
+e1	e2	organization	student	this is a student organization founded by some master student at university of rajasthan india
+e1	e2	boy	windmills	self-educated malawi boy builds windmills out of junk
+e1	e2	seminars	area	seminars and conferences have been organised around the asia-pacific area in the most recent years by different organisations and institutions
+e1	e2	deleveraging	crisis	the deleveraging triggered by the crisis implies that countries that hoarded reserves have been reaping the benefits
+e1	e2	shipyard	vessel	the world's largest shipyard in ulsan slips a newly-built, multi-million dollar vessel into the water every four working days
+e1	e2	members	ordinance	the historic district commission members drafted a demolition delay ordinance that went before the board of selectmen last year
+e1	e2	substance	cytoplasm	the substance is exported to the cytoplasm
+e1	e2	treasure trove	concerts	this region boasts a treasure trove of concerts, museums, and other cultural offerings
+e1	e2	woman	family	the woman was taken from her native family and addopted in england on some relocation scheme in the 1960's
+e1	e2	clutch	mechanics	i look around to discover he's about two metres away, obscured from view by a clutch of force india mechanics
+e1	e2	company	house	the company has constructed a demonstration house at the bre innovation park, at watford, using the same combination of timber and hemcrete
+e1	e2	team	brilliance	in a tense struggle, the other team prevailed in convincing fashion with a flurry of sacrifical brilliance
+e1	e2	dispute	plot	it is a dispute over a plot of land where hundreds of babies are believed to be buried
+e1	e2	camaraderie	supporters	each year, waterfowl enthusiasts and conservationists gather to learn about du's priorities, socialize and enjoy the camaraderie of other du supporters
+e1	e2	methadone	buzz	methadone gives a buzz too, but it's the most effective way to reel in heroin addicts into treatment and real life
+e1	e2	handgun	safe	they were not issued guns at the time, but the office did have one handgun that was locked in a safe; however, there was no ammunition
+e1	e2	discourse	poet	it's a long, polyphonic novel bookended by a virtuoso first-person discourse from madero, a cocky, seventeen-year-old student poet
+e1	e2	jar	lid	make two holes in the jar lid, one hole in the middle of the lid and the other near the edge
+e1	e2	fog	delays	fog caused delays at the charlotte douglas international airport monday morning
+e1	e2	handful	locations	clearwire customers in a handful of locations were unable to get online for several hours due to a network outage late tuesday
+e1	e2	convention	ownership	it is a common informal convention to reserve or declare full or partial ownership of a community resource
+e1	e2	ideas	issue	below you find my ideas with regard to this issue
+e1	e2	legion	archers	the archers of the eyes were an elite legion of elven archers who served troughout various wars
+e1	e2	squadron	swans	a little later you're admiring a squadron of huge, white swans soaring over a nearly unspoiled natural area where it's hard to believe that a big city is only minutes away
+e1	e2	money	artwork	the celebrity poured money into modern artwork
+e1	e2	volume	understanding	this volume synthesizes current understanding of the ecology of alaska's boreal forests
+e1	e2	officials	dossier	the official is one of the senior officials involved in drawing up the september dossier
+e1	e2	phrase	e-mail	the phrase originated in an e-mail of july 11, 2003, from cooper to his time bureau chief, referring to a conversation with karl rove
+e1	e2	buns	steamer	we placed the buns into the steamer, leaving 1-2 inches between each bun
+e1	e2	dehydration	death	dehydration is one of the lead causes of death in the world due to dirty water and felt this should be emphasized in global charity documentation
+e1	e2	tissue	capsule	an encapsulating composition is infused into the channel to encapsulate the tissue in a capsule
+e1	e2	book	friend	i first became acquainted with the book through an audio book i was given by a dear friend of mine a few years ago
+e1	e2	baby	wipes	a baby uses a box of baby wipes per week
+e1	e2	ship	port	the ship sailed from the port only once and was registered in liverpool
+e1	e2	fling	oxbirds	a fling of oxbirds is known by the singular and beautiful appearance those birds present in the air; the grace, swiftness, and compactness of their flight
+e1	e2	reel	can	this particular reel was in a can where the writing on the label was completely obscured by a substance that looks like hamburger mustard
+e1	e2	accident	delays	accident causes delays on bw parkway
+e1	e2	student	telephone	student support by telephone has a long tradition in open and distance learning
+e1	e2	user	button	a user activates the device with the power-on button
+e1	e2	plate	electroscope	the presence of the charged object above the plate of the electroscope, induces electrons within the electroscope to move accordingly
+e1	e2	hostel	building	the hostel comprises of a main building of 3 floors, it started its life as a nun's convent that's been renovated
+e1	e2	suffering	crisis	individual donors make a significant difference in addressing the suffering caused by the economic crisis
+e1	e2	rags	receptacle	greasy or oily rags or materials subject to spontaneous ignition are deposited in a receptacle
+e1	e2	volume	inscriptions	the rest of the volume presents the inscriptions, giving the circumstances of finding
+e1	e2	comradeship	brothers	i'm so honored to represent my father in this comradeship of brothers
+e1	e2	person	goods	a person who prepares baked goods as a profession is called a baker
+e1	e2	infection	fungus	this is a yeast infection of the esophagus caused by the same fungus that causes vaginal yeast infections
+e1	e2	tonsillitis	micro-organisms	tonsillitis is caused by infection by a variety of different micro-organisms
+e1	e2	location	circle	the location of each airport and presence of control towers is indicated with a circle
+e1	e2	electricity	biomass	the french government published on 13 january 2010 new guaranteed tariffs for the purchase of electricity produced from biomass, geothermal and solar by the public electricity grid management companies
+e1	e2	aircraft	approach	the aircraft was making a third approach to irkutsk, a scheduled refueling stop, when it crashed
+e1	e2	moments	year	the party-goers had an array of favorite moments from the past year, from celebrity scandals to personal triumphs, but everyone seemed focused on their resolutions and things to come
+e1	e2	memes	copies	successful memes spread into numerous copies whereas unsuccessful ones become extinct
+e1	e2	cocaine	pineapples	cocaine was hidden in the pineapples exported from ecuador to medellin city of columbia
+e1	e2	committee	people	the committee is composed of people from every department
+e1	e2	landslides	deaths	landslides caused the majority of the deaths
+e1	e2	references	name index	i have added references into the name index
+e1	e2	rain	power outage	rain and wind cause power outage in los angeles 11:24, october 15, 2009
+e1	e2	publication	developments	this weekly economic publication analyzes and interprets financial, commercial and industrial developments
+e1	e2	machine	memory	this machine has a memory of 5000 slots and in this memory we can stock 500 customers and products
+e1	e2	humiliation	people	the humiliation comes from authorities and people making him loose faith in humanity
+e1	e2	exhibition	contacts	the exhibition examines the first sustained contacts between american people and european explorers, conquerors and settlers from 1492 to 1600
+e1	e2	visit	sensation	the visit caused a sensation on the whangaparaoa peninsula with people reporting the orca and rushing out to photograph and film them, from a safe distance
+e1	e2	guard	podium	within a minute, the guard leaves the podium again and disappears into the crowd
+e1	e2	virus	bird	the a/h1n1 virus originated in an asian bird that was exported to mexico, where it may have reassorted in a pig before infecting people
+e1	e2	hands	tomb	human hands built this extravagant tomb for the god king
+e1	e2	email	person	i had just returned from a wonderful meal at gusto when a mysterious email arrived from an unknown person identified only as, salumi monger
+e1	e2	reproductive toxicity	nitrite	increased reproductive toxicity of landfill leachate after degradation was caused by nitrite
+e1	e2	quotes	movies	here are my favourite quotes from movies, songs and friends
+e1	e2	car	seat	this group 0+ baby car seat fits easily into the car and connects to the jane powertwin pro pushchair (sold separately) to make a travel system
+e1	e2	scuttle	coal	i maintained an even temperature in my ward by bringing in a scuttle of coal for the day's business
+e1	e2	chairman	political party	he was a civilian president, but also he was functioning as the chairman of the political party that he founded from the cantonment
+e1	e2	practices	programmers	guru jakob nielsen gives his advice on best practices for programmers
+e1	e2	brew	cauldron	she began to create a brew in her cauldron, that would take an entire year to prepare
+e1	e2	discussion	issues	one year later, a follow-up workshop was held to provide a focused discussion on these issues from a research, practice and policy perspective
+e1	e2	recovery	next year	the shocking macro-economics numbers have postponed the recovery to next year
+e1	e2	book	relationship	the book asserts the intrinsic relationship between psychotherapy, human rights and politics
+e1	e2	guards	building	as soon as the guards had left the building to investigate, he scrambled through the window and looked around
+e1	e2	wheat	starch	the wheat starch has had more than one-hundred-year tradition in krnov
+e1	e2	death	vat	death in a vat of chocolate was just waiting for some witty hilarious jokes
+e1	e2	dataset	documents	the dataset was extracted from internal documents of the ministry of justice and analysed using standard demographic and epidemiological methods
+e1	e2	bird	wing	a bird is touching the sun with his wing
+e1	e2	code	process	we have injected the code into the native process
+e1	e2	man	testosterone	a man relaxes with higher levels of testosterone, and a woman relaxes by secretion of oxytocin
+e1	e2	fire	area	the fire originated in an area of the plant housing cement mixing and lifting equipment
+e1	e2	tritium	water	the braidwood generating station, owned by the exelon corporation, has leaked tritium into underground water
+e1	e2	comment	developer	his approach is similar to a recent comment made by a prominent video game developer
+e1	e2	diabetes	disorders	diabetes is a group of metabolic disorders characterized by a hyperglycemia resulting from defects in insulin secretion, insulin action, or both
+e1	e2	fleet	ship	the twenty-fifth ship, the fleet's command ship shinbatsu, continued on into saturn space instead of returning home, escorted by the command ships shugotenshi and kergueren
+e1	e2	tool	handles	the rivet tool offers long, ergonomically designed handles to increase leverage, and to secure the rivet in the nosepiece while the tool is in use, in any position
+e1	e2	butterfly	patio	yesterday a big huge beautiful orange butterfly flew into my patio
+e1	e2	daughter	coma	his daughter fell into perpetual coma by car accident
+e1	e2	division	soldiers	still segregated in world war i, the u.s. army was reluctant to use its 93d division of black soldiers in combat and instead assigned the division's three national guard and one draftee regiments to the french army
+e1	e2	variations	stratospheric winds	the variations are caused by stratospheric winds and the chemical production and destruction of ozone
+e1	e2	plum	wine	takara plum is a rich, sweet and aromatic plum wine suitable as an aperitif
+e1	e2	introduction	book	this is from the introduction in the book "fountain pens and pencils, the golden age of writing instruments" by george fischler and stuart schneider, 1990
+e1	e2	rock	strokes	the sketchy rock in figure 16 is built up of many separate brush strokes
+e1	e2	creator	worm	microsoft has put a price of $250000 on the head of the creator of the conficker internet worm
+e1	e2	balm	soul	you have poured balm into my anxious soul
+e1	e2	man	custody	the cops took the man into custody
+e1	e2	reservoir	operation	now, this reservoir is put into operation
+e1	e2	statement	leadership	a statement by the leadership of the smaller italy of principles party said berlusconi's only alternative would be "to resign immediately"
+e1	e2	fish	shoal	some fish swim in a shoal for protection
+e1	e2	talk	challenges	his 'intensely personal' talk tackles the great challenges facing immigrants today
+e1	e2	correspondence	cheque	the correspondence encloses a purported cheque, as described above, for $2980.00, to go towards these fees
+e1	e2	class	therapeutic benefits	the purpose of the class was to examine the therapeutic benefits of writing and to discern whether writing can be a help or a hinderance in some situations
+e1	e2	ring	partners	it is a leaderless organization, although there is an "inner" ring of partners, and an "outer" ring of additional members that are associated with the wikiring, but have limited rights with regards to voting and access to shared resources
+e1	e2	bolt	firearm	blowback firearms use the expanding gas impinging on the cartridge itself to push the bolt of the firearm rearward
+e1	e2	water	evaporators	the water evaporated from the evaporators is condensed in the condenser and can be reused in the process
+e1	e2	questionnaire	sections	the questionnaire comprises three sections: (i) the dissemination of budget information, (ii) the executive's annual budget proposal to the legislature and the availability of other information that would contribute to analysis of budget policies and practices and (iii) the four phases of the budget process
+e1	e2	disputation	lawyers	the last hereditary sheriff of galloway used to silence the disputation of lawyers in his court by calling them "schoondrels! blethering loons!
+e1	e2	benefits	sentence	these benefits have been eloquently described in the last sentence of the preamble
+e1	e2	biosurfactant	oil	the efficiency of the biosurfactant produced from used vegetable oil was compared to other commercially available surfactants and the results were comparable
+e1	e2	bottle	isopropanol	i carry a spray bottle with 91% isopropanol in it
+e1	e2	letter	group	the letter was sent from group to group of the dispersed believers to try and build them up "to encourage them" to fill them with hope
+e1	e2	rudders	towboats	flanking or backing rudders are used by towboats and other vessels that require a high degree of manoeuvrability
+e1	e2	tribes	houses	many tribes used animal hides to build houses such as tepees and wigwams
+e1	e2	boat	harbour	the boat basically sails from the harbour to an area of a beach where they are supposed to transfer you to a smaller boat and go to the beach
+e1	e2	anxiety	accident	the anxiety caused by the accident, which appears to show no sign of diminishing, and its negative impact on the living conditions in the affected areas, may be the principal reason for the increase in poor reported health
+e1	e2	company	obligations	this company has eluded from state budget fiscal obligations (vat and profit tax) totalizing 2.183.351 lei
+e1	e2	room	corner	my room has been moved into the corner of the first floor
+e1	e2	file cabinet	iou	it's a file cabinet in washington with an iou in it
+e1	e2	policeman	police force	it's about a corrupt policeman in a corrupt police force who changes his ways
+e1	e2	sunflower	oil	the mid-oleic sunflower oil was compared to cottonseed (gossypium spp.) oil, the "gold standard" for frying
+e1	e2	stores	areas	discount department stores have central customer checkout areas, generally in the front area of the store
+e1	e2	publications	similarities	the game received mixed reviews, with some of video games publications commenting on the similarities between other games from dragon ball
+e1	e2	remnants	box	the remnants of einstein's brain were in a box marked "costa cider.
+e1	e2	clowder	cats	my vision of heaven is to be surrounded by a clowder of cats
+e1	e2	soul	body	the soul departs from the body for eternity
+e1	e2	remote control	water	accidentally, my remote control fell into the water
+e1	e2	energy	charge	we assume that the energy release from the charge is pot instantaneous, but it depends on time
+e1	e2	caravan	camels	caillie dutifully explored the city for four weeks, then departed in a huge caravan of 1400 camels
+e1	e2	design	architect	the chinesischer turm ("chinese tower") is a 25 metre high wooden structure, first constructed in 1789 to 1790, from a design by a mannheimer military architect
+e1	e2	acne	cosmetics	this mild and relatively common form of acne is caused by cosmetics
+e1	e2	light	face	the light was radiating from the face of jesus christ
+e1	e2	man	knife	the man pulled it and the staples off the door, prying gently with a putty knife
+e1	e2	damage	reconstruction	the painting shows a historical view of the damage caused by the 1693 catania earthquake and the reconstruction activities
+e1	e2	dialogue	economic impact	the dialogue at the summit also covered the economic impact of ict literacy
+e1	e2	light	turrets	the only light was from two turrets of bulletproof glass
+e1	e2	sedge	bitterns	quaint things the women wrought for her -- pomanders and cushions of thistledown; and the men were never happier than when they could tell her of the first thrush's egg in the thorn-bush or the sedge of bitterns that haunted the marsh
+e1	e2	questions	cultural differences	most americans are interested in topics or questions that have to do with cultural differences and with language
+e1	e2	phosphorus	calcium loss	the widespread opinion that both protein and phosphorus cause calcium loss is examined
+e1	e2	furnace	thermostat	the furnace thermostat is the nerve center of your home heating system
+e1	e2	bureau	committee	the bureau established an audit-and-risk committee based on the large number of receiverships and an external auditor was appointed to review all 2009 receivership files
+e1	e2	mover	hamburger	that night, at dinnertime, the prime mover eats the philosophical pickle with a hamburger
+e1	e2	wallet	locker	the wallet was inside of a locker designated for union employees
+e1	e2	chemicals	river	they have dumped chemicals into the local river
+e1	e2	preview	blog	the preview of a new dell laptop has been leaked to this blog
+e1	e2	radio	development	a local fm radio keeps the town informed about local and international development
+e1	e2	convict	claim	the convict protects pip with a claim that he stole the items himself
+e1	e2	dust	irritation	ambient vanadium pentoxide dust produces irritation of the eyes, nose and throat
+e1	e2	plastic bag	marijuana	on the floor of the passenger side, they found a plastic bag with marijuana inside
+e1	e2	thermostat	refrigerator	adjust the thermostat of the refrigerator to between 36 to 38 degrees fahrenheit, and make sure the freezer is set between zero to 5 degrees
+e1	e2	crisis	sector	the crisis originated in an over-leveraged corporate sector and a banking sector that had mismatched assets and liabilities
+e1	e2	hormone	gland	it is a hormone that is produced by the pituitary gland and has widespread effects on the body
+e1	e2	researcher	programme	as a strategic move, the researcher started the school with a third-year programme with mature students
+e1	e2	boxes	house	the old lady moved the boxes in the corridor into her own house
+e1	e2	heat	metamorphism	the heat and pressure cause metamorphism to occur
+e1	e2	optimization	engineers	as a consequence, optimization is now viewed as an indispensable tool of the trade for engineers working in many different industries
+e1	e2	architect	strip	instead, the architect measures 'the sage' with a flexible strip of metal
+e1	e2	recipe	friends	the recipe comes from our friends at evil mad scientist laboratories
+e1	e2	mastiffs	homes	they misplaced mastiffs into homes
+e1	e2	article	music	i have recently found a little article claiming that music affects our health both improving and worsening it
+e1	e2	bottle	gold dust	the winner of the goron races gets a bottle full of gold dust
+e1	e2	weight	collapse	the weight of the concrete on the soft materials caused a second ground collapse on the following sunday night
+e1	e2	committee	recommendations	in its last 12 meetings this year the committee has made about 30-35 recommendations
+e1	e2	nose	tissue	the inside of your nose is lined with a moist, thin layer of tissue called a mucous membrane (say: myoo-kus mem-brayne)
+e1	e2	rules	behavior	these rules regulate human's behavior toward eachother and serve to maintain a sense of social unity
+e1	e2	sadness	fear	but just think, sadness leads to fear then fear leads to anger
+e1	e2	padding	helmets	then, padding was then put inside the helmets so they fit comfortably and securely
+e1	e2	letters	addresses	individualized letters have been sent to the following addresses
+e1	e2	kitchen	fridge	the kitchen has a fridge and all necessary utensils
+e1	e2	damage	hallucinogens	by far the greatest damage has been caused by the illicit use of the hallucinogens
+e1	e2	flu	chills	the symptoms of h1n1 flu include fever, cough, sore throat, runny or stuffy nose, body aches, headache, chills, fatigue, and possibly vomiting or diarrhea
+e1	e2	device	port	another device was inserted into another usb port
+e1	e2	joke	comedy	when a joke driven comedy has weaker jokes, there's nothing behind them
+e1	e2	grain	whisky	this reputation as a cheap filler for blends has meant grain whisky has been overlooked
+e1	e2	cistern	liquids	in a cistern that stores cold liquids, the concrete ring serving as juncture element may be thermally lagged against the rock
+e1	e2	policy	prevention	eu enlargement policy was presented as a central instrument for eu conflict prevention
+e1	e2	catapult	arm	i changed the length of the catapult arm and i changed the rubber band
+e1	e2	decedent	yard	the decedent had left the nursery supply company's main yard earlier in the day
+e1	e2	author	birth	the dickens community archive project marks the bicentenary of the author's birth
+e1	e2	page	conventions	this page carries a list of some of these conventions
+e1	e2	bean	flour	the emc of the common bean flour was determined at 10, 25, and 40 c
+e1	e2	regulation	valve	pressure regulation using the valve and different amounts of fluid goes a long way in keeping your hydraulic log splitter in action
+e1	e2	bullet	head	a mob wanna-be graphically described yesterday how he put a bullet into a gangster's head in a twisted attempt to earn respect in his brooklyn neighborhood
+e1	e2	details	interview	inside of it, the first details about the game were revealed through an interview with series director masahiro yasuma
+e1	e2	debris	fire	there is the evidence, photographic and otherwise, recording the debris caused by the subsequent fire and the explosions
+e1	e2	flu	stress	most illnesses, including colds and flu, cause a toxic overload that also increases the stress on the kidneys
+e1	e2	slot machine	reels	this particular slot machine has three reels and two paylines
+e1	e2	rod	cylinder	for example, if the user is bench-pressing the bar, the small end of the lever pushes down on the rod of the hydraulic cylinder
+e1	e2	archive	months	the archive contains reviews from previous months
+e1	e2	pages	significance	bertolli takes pages and pages of text to explain the significance of flours
+e1	e2	team	general counsel	that is one of the many reasons that a ceo's team includes an experienced general counsel
+e1	e2	merchant	duct-flutes	this is an allegory illustrating a flemish proverb which shows a merchant with a basket of seven duct-flutes for sale
+e1	e2	plurality	features	the feature analysis storage stores the plurality of predetermined features extracted from the retrieved textual opinions
+e1	e2	accident	death	this case arises from a december 21, 2005 automobile accident that resulted in the death of larry haynes
+e1	e2	technique	laser	the photodeflection technique or mirage method consists in periodically heating a sample with a pump laser modulated by an optical chopper
+e1	e2	plant	leaves	at the moment, we have to expend a great deal of effort to fight black sigatoka, which attacks the banana plant's leaves
+e1	e2	starch	sugars	the starch is the source of the newly formed sugars
+e1	e2	tree	woods	the oak tree was growing in the woods of the longleat estate, in wiltshire, at the time darwin was alive and developing his theory
+e1	e2	council	zones	the council has carved the city into zones it calls "airsheds", and the most affected areas are those where the new rules are being applied first
+e1	e2	theme	street vision	the theme is centered around urban street vision, with a philosophical future edge
+e1	e2	fever	vaccines	two of my girls had the high fever from vaccines, and our family doctor thought nothing of it
+e1	e2	decision	maker	value of information (voi or voi) is the amount a decision maker would be willing to pay for information prior to making a decision
+e1	e2	bodies	barrels	santiago meza lopez, known as the stew maker, stuffed bodies into barrels of lye for drug cartels
+e1	e2	baseball	arbitrator	former baseball arbitrator thomas roberts died due to age-related complications last wednesday
+e1	e2	tree	woods	a tree growing in the woods often develops long roots (15 to 25 feet) rather than a compact root system in order to compete with the roots of existing trees
+e1	e2	acne	oily skin	acne is caused by oily skin and often has black or whiteheads, inflamed sores, and infected sores along with scars
+e1	e2	movie	box set	this movie was in a box set with 20 others, with varying quality, and i can safely say that this title was right at the bottom of the heap
+e1	e2	dirt	acne	excess oil, dirt and bacteria cause acne
+e1	e2	bottle	canteen	the bottle carrier converts your bottle into a canteen
+e1	e2	coil	galvanometer	the coil of the galvanometer turns about a vertical axis in the plane of the coil, passing through its centre of gravity and perpendicular to the field
+e1	e2	project	art	the project uses art as an instrument to provide viewers different insights
+e1	e2	squads	shots	both squads battered the opposing goaltender with a continuous flurry of shots
+e1	e2	fuselage	bay	the fuselage accommodated a camera bay, flare bay and an additional fuel tank
+e1	e2	rabble	persons	i saw come out of london, even unto the presence of the prince, a great rabble of mean and light persons
+e1	e2	pole	receptacle	my dish is attached to a pole that resides in a receptacle designed for just such a purpose
+e1	e2	pillow	foam	the best mode of the invention is to form the pillow of firm foam rather than using cotton or cloth or feather filers
+e1	e2	pile	books	of course the problem is christmas just passed so i've got a brand new pile of unread books to contend with
+e1	e2	rules	criteria	the proposed permanent rules establish criteria and procedures for awarding grants to eligible applicants
+e1	e2	remnant	epochs	as a geologically inactive remnant from accretionary epochs of solar system history, callisto was expected to be a dead, cratered relict, useful only as a contrast to the other, more geologically active satellites
+e1	e2	blogs	life	some of my most recent blogs were concerned with life on the croft in various seasons
+e1	e2	teacher	blackboard	he proposed writing a teacher's guide to blackboard drawing
+e1	e2	categories	tourism	they break down into different categories, including tourism, financial services (such as banks, insurance companies), shipping, telecommunications, labour money remitted by nationals working abroad), public services (such as health care, sanitation and education), and public utilities like water, electricity and gas
+e1	e2	water	ocean	ninety percent of the water evaporated from the ocean falls back on the ocean as rain
+e1	e2	mother	depression	my mother sank into a deep depression after breast cancer scare
+e1	e2	parade	athletes	the event was to be kicked off by a parade of the competing athletes, followed by a speech i was to give prior to the opening of competition
+e1	e2	harm	flood	the response to the harm caused by the flood, although institutionally organized, relied mostly on individuals joined in a common purpose rather than on an orchestrated effort by established hand binderies
+e1	e2	history	book	the history has recently (2008) been set out in a book by arnie gibbons
+e1	e2	milk	sack	i grew up with milk in a sack
+e1	e2	work	themes	his previous work has explored archetypal and symbolic themes
+e1	e2	regiment	archers	in addition to being the fellowship's guide in lothlorien, in the second movie he leads a regiment of elven archers from lorien to the battle of helm's deep, where he is eventually slain by an uruk-hai along with many of his archers
+e1	e2	skin	face	rosacea is a longterm disorder in which the skin of the face becomes red and develops pimples, lesions, and more rarely enlargement of the nose
+e1	e2	formations	year	this category classifies military units and formations by the year in which they were established
+e1	e2	cow	milk	the cappuccino's climate change impact depends on whether the cafe is double-glazed, the decisions the staff and i take to get there, the diet of the methane-producing cow that produced the milk and the source of power for the espresso machine
+e1	e2	batteries	power	larger batteries provide standby power for telephone exchanges or computer data centers
+e1	e2	burner	dryer	the burner of the dryer is lined with more than 3 cm thick castable refractory material
+e1	e2	humpback	flipper	the water rushing off that safe platform started to wash the seal back into the sea, but then the humpback gave the seal a gentle nudge with its flipper
+e1	e2	vessels	badge	until 1864 vessels in the service of certain uk public offices defaced the red ensign with the badge of their office
+e1	e2	prince	frosting	the prince decorated the cake with a frosting i pre-made from confectioner's sugar
+e1	e2	pleasure	suffering	slaanesh enjoys every aspect of experience, deriving pleasure from pain and suffering
+e1	e2	chicken	soup	above all, the prime ingredient in chicken soup is love
+e1	e2	casket	casket	we discovered that a casket was placed inside a second casket made of zinc
+e1	e2	window	train	from the window of a train the world is a visual banquet, one you taste and inhale as it flows past your window
+e1	e2	drawing	man	a reconstruction drawing from 1954 shows a man wearing the cape over his shoulders
+e1	e2	chess openings	literature	it is one of the oldest chess openings, having been discussed in the literature by 1497
+e1	e2	sweeper	end	a sweeper starts at an end then runs to the opposite end
+e1	e2	abridger	eye	the abridger did his job carefully, and with a fairly good eye for consequential alterations
+e1	e2	rumors	public	rumors have been leaked to the public
+e1	e2	infant	box	the infant was in a box
+e1	e2	trail	village	the trail extended from the coushatta village on the sabine river through the area of ten present texas counties and merged with the atascosito road in colorado county
+e1	e2	grower	moldboard	the grower had to "flip plow" the field with a modified moldboard
+e1	e2	maker	handbags	the chief executive of bottega veneta, the italian maker of the coveted and distinctive woven handbags, is planning for the worst while hoping for something better
+e1	e2	recipe	grandmother	here is a reliable and tasty cookie recipe from my grandmother
+e1	e2	steam	combustion	so solar thermal power generation works essentially the same as generation from fossil fuels except that instead of using steam produced from the combustion of fossil fuels, the steam is produced by the heat collected from sunlight
+e1	e2	timers	event	recall that in the blink application, the timers were started from the booted event
+e1	e2	clergy	faiths	bishop v. gene robinson of new hampshire and more than 300 clergy of various faiths plan to spend tuesday on capitol hill lobbying lawmakers to push through a bill that broadens the definition of hate crimes to include those motivated by a person's sexual orientation, gender identity and disability
+e1	e2	teacher	book	this primary school teacher has completed a whole book with his class in just one week
+e1	e2	declaration	climate change	the cornish pirates have signed a declaration to tackle climate change as part of their commitment to save energy and reduce their environmental footprint
+e1	e2	contents	packet	we dissolved the contents of one packet in a carafe of water and ran the brew cycle
+e1	e2	lesions	hemiparesis	lesions affecting the medial part of the premotor cortex, the sma and sparing the precentral gyrus caused a contralateral hemiparesis predominating on the leg but predominating proximally on both leg and arm
+e1	e2	book	role	this book provides a powerful analysis of the role that information and communication technologies can have in teaching and learning
+e1	e2	frontpage	news paper	in 1974, the american sociologist david l. phillips showed that publications of suicides on the frontpage of the news paper were followed by an increase in national suicide rates in the month after the publication
+e1	e2	chip	reliquary	a chip of his breastbone the shape and size of a pinkie fingernail is preserved in a reliquary kept in the rectory
+e1	e2	blank	carton	a die-cut and creased cartonboard blank is made into a carton
+e1	e2	princess	storm	thus, the princess was born in the midst of the storm that swept over the world in march, 1848
+e1	e2	article	impulsivity	in this article, he explores impulsivity in detail
+e1	e2	cadre	combinations	newer damper designs have been tested to accommodate a cadre of various flanged connection combinations to comply with ul's breakaway requirements
+e1	e2	sleeve	blouse	i finished my little 30s puff sleeve blouse last night/early this morning
+e1	e2	congestion	delays	resulting congestion caused delays of 15-20 minutes to northeast corridor, north jersey coast line and midtown direct trains
+e1	e2	report	death	the rcmp released its report this week on the death of robert dziekanski
+e1	e2	suspects	police	he handed the suspects over to the police
+e1	e2	concerns	data protection	concerns regarding data protection had been raised by a number of authorities
+e1	e2	term	metaphor	the term is derived from a boxing metaphor - when boxers train on a heavy bag they can knock the bag "off the hook"
+e1	e2	officer	ram	at 5:30am my son was right behind the officer who battered the door down with a huge steel ram
+e1	e2	verses	people	in america, september 11 gave rise to a mass of verses written by ordinary people to express their grief
+e1	e2	competition	station	khzz experienced competition from former oldies station khyl, but both stations ended up giving up the format, with khzz turning to oldies
+e1	e2	proverb	parts	xiehouyu is a chinese proverb consisting of two parts
+e1	e2	plasma	discharge	a plasma was generated by an electric discharge between electrodes located in the focal plane of the lens and separated by ~ 1 cm from one another
+e1	e2	indicator	bus	the speed indicator of the bus wasn't working and the driver was driving like mad
+e1	e2	copper	molds	molten copper is poured into molds at chuquicamata copper refinery
+e1	e2	padlock	cage	a careless attendant had hooked the padlock of the monkey cage in the staple, but had not locked it
+e1	e2	book	social history	the book is rich in social history as more traces the origins and subsequent careers of numerous students and the experiences of numerous faculty
+e1	e2	coffee	pot	the coffee grounds fall to the bottom of the pot, and the coffee is poured off into a second pot known as a mutbak
+e1	e2	ensemble	clothes	a group of women from curves timaru won best-dressed prize with their ensemble of purple clothes, colourful wigs and sparkly tiaras
+e1	e2	dust	caisson	paint dust collected from a grit-blasting operation inside a caisson was stirred up using a leave blower
+e1	e2	treatment	ultrasound	described herein are improved apparatus and method for tissue treatment with high intensity-focused ultrasound
+e1	e2	lathe	friend	the clutch holder was made with a lathe by a friend of mine
+e1	e2	jump	deterioration	the cause for the jump to over 30,000 was the deterioration in the economy triggered by a series of bankruptcies among banks and securities firms
+e1	e2	cocaine	pressure	both cocaine and crack cocaine cause constricted blood vessels, increased heart rate, body temperature and blood pressure
+e1	e2	file	pages	michael jackson's fbi file consists of about 600 pages
+e1	e2	locomotives	engines	because steam locomotives included one or more steam engines, they are sometimes referred to as "steam engines"
+e1	e2	dirt	canister	it took the dirt out of the house into a canister which was located in the garage
+e1	e2	spike	glitch	as the compressor on the frig turned on caused a voltage spike on the electrical line, which caused a glitch in the "room commander" system
+e1	e2	complex	restaurant	the complex includes a restaurant, shop and the "adventure centre"
+e1	e2	areas	spaces	furthermore, several areas have also been added to the spaces
+e1	e2	recordings	public domain	all librivox recordings have been released into the public domain
+e1	e2	brigade	guns	at full establishment, a brigade of 18-lbr field guns consisted of 795 men of whom 23 were officers
+e1	e2	stimulation	latency	stimulation of the posterior horn of the medial meniscus produced a measurable amount of cmap latency for the semimembranosus muscle
+e1	e2	artist	pointer	the artist moves a pointer attached to one part of the pantograph along the outline of the original flat image, and a pencil attached to another part traces out the image but at a larger scale
+e1	e2	oatmeal	cookies	thick oatmeal cookies are soft, while the thin ones are crispy
+e1	e2	clamour	rooks	from their sleeping place in some unseen vale below, came the clamour of homing rooks
+e1	e2	grenade	crowd	insurgents in asadabad have thrown a grenade into the crowd
+e1	e2	intellect	pen	hands wield the sword in the realm of the flesh, but the intellect wields the pen in the realm of understanding, or of the spirit
+e1	e2	verses	freedom	most of the verses of the plantation songs had some reference to freedom
+e1	e2	outbreak	vaccine	a polio outbreak in nigeria was caused by the vaccine designed to stop it, leaving at least 69 children paralyzed
+e1	e2	communion	churches	the pyramid of champagne flutes is like the communion of local churches that comprise the catholic church
+e1	e2	suitcase	items	i left belgium to return to italy with a suitcase full of items i cannot find here and more importantly with a more positive attitude
+e1	e2	facemasks	reduction	this document provides updated interim guidance on the use of facemasks and respirators for reduction of exposure to 2009 influenza a
+e1	e2	report	requirements	his becomes version 1 of the report and is the report that fulfills compliance with the arra section 1512 reporting requirements
+e1	e2	ads	dangers	warning labels on cigarette packs and ads inform about dangers and, implicitly, to discourage use
+e1	e2	afternoon	drink	hotel la residencia was used by dali frequently for his afternoon drink and chat sessions, and has lovely two-level rooms
+e1	e2	swim bladder	fish	the sonar picks up the swim bladder of the fish
+e1	e2	sailor	cudgel	"national discourse" (1780) shows a stout british sailor with a cudgel staring down a relatively effete french seaman with a sword
+e1	e2	menage	styles	tongsville uses a menage of pixel styles that are best compared to famed digitally designed experiences like netbabyworld and eboy's ecity
+e1	e2	series	crimes	the three-part irish crime documentary series examined three memorable and notorious large-scale crimes committed in the country
+e1	e2	officers	leave	the officers have been placed on administrative leave
+e1	e2	stress	panic attacks	stress and anxiety trigger panic attacks, however healthy people may experience panic attacks, but they are no that common
+e1	e2	pads	mice	we examined the electrical resistance of the paw pads of mice under the same conditions as used previously in studies of the passive avoidance response
+e1	e2	graph	format	the graph was stored in live format
+e1	e2	works	epistemology	he published important works on epistemology, as well as works relevant to religion, law, and history
+e1	e2	drift	cattle traffic	fortunately the drift of the cattle traffic is eastward, and as yet there has been no propagation of the poison in the great cattle ranges of the west
+e1	e2	metro	station	the construction work of the metro station for line 6 started in september 2007
+e1	e2	sand	hourglass	this is due to the amount of sand in the hourglass and the size of the hole the sand must pass through
+e1	e2	president	jobs	the former president in my company has moved into private equity jobs
+e1	e2	staff	shop	in order for you to find the exact products that you are looking for, the staff in the shop gives advice over the phone; just call +45 33 69
+e1	e2	array	group	the structure is similar to a microfiber array developed by the same group of researchers in 2006
+e1	e2	head	jar	his head was in a jar, but most of his brain stem and one ear was left on his body
+e1	e2	band	products	5 gigahertz is a radio frequency band that is used by 802.11a/n wi-fi products
+e1	e2	processes	acids	amino acid synthesis is the set of biochemical processes (metabolic pathways) by which the various amino acids are produced from other compounds
+e1	e2	ring	associates	after arresting a computer hacker who stole $2 million from the federal reserve, jake assumes his identity to infiltrate a ring of his associates and discover what their next target will be
+e1	e2	forces	troops	washington's forces defeated the british in 1781 with the help of french troops and german military officer baron von steuben
+e1	e2	switchboard	operator	the article describes the tragedy of a switchboard operator
+e1	e2	discussion	content	the discussion around content shifts to a curation model
+e1	e2	body	laundry bag	the child's body was abandoned placed in a laundry bag that was sealed in a plastic garbage bag before it was left behind in the woods
+e1	e2	products	agreement	the software products governed by this agreement are the viewpoint media playerand the viewpoint manager
+e1	e2	battery	questions	in this study, subjects from two different societies were asked to play ultimatum games and subsequently to answer a battery of attitudinal questions
+e1	e2	goods	countries	goods such as soaps and towels were transported into countries in central africa
+e1	e2	contestant	answer	the contestant gave an answer that drew a mixed reaction from the audience
+e1	e2	course	holes	the course comprises 9 holes through the listed historic park round gilling castle, and provides a stimulating challenge for any golfer
+e1	e2	textile	factories	in new england in the early to mid-19th century, many cotton and textile factories employed large numbers of female adolescent workers from the new england area
+e1	e2	library	books	as well as being a writer, landis was also a collector, and by the time of his death had laid the foundation of a library of rare books on korea
+e1	e2	mouth	cave	man at the norhtern edge of the mouth of the cave of stora forvar, with a stone age settlement which was excavated in 1888-1893
+e1	e2	anthology	songs	chinese literature begins with shijing (book of odes), an anthology of songs, poems, and hymns
+e1	e2	sadness	dissatisfaction	sadness leads to dissatisfaction with the job
+e1	e2	certificate	product	a grade i certificate was awarded to the product
+e1	e2	sounds	species	the word "song" is used to describe the pattern of regular and predictable sounds made by some species of whales, notably the humpback whale
+e1	e2	baby	cedar chest	a 7-month-old baby was locked in a 2-by-3 foot cedar chest hidden underneath her aunt's bed for 12 hours before police found her wednesday
+e1	e2	fitter	gauge	for very young children the fitter measures the foot with a little hand gauge but when the child gets older they get to go on the state of the art
+e1	e2	system	power	by 1945 the french electric system was generating more power than it had before the war
+e1	e2	screaming	shooting	you see and hear hackman's screaming after the dreadful shooting
+e1	e2	excerpt	theme	the whole excerpt revolved around one single theme
+e1	e2	rhyme	thing	the "magic e" was a rhyme by an orange alien robot thing that sang along the lines of: "kit, becomes kite with me..."
+e1	e2	berry	wine	berry wine has the potential to be really remarkably awful
+e1	e2	water	erosion	wind and water erosion is confined to farmlands
+e1	e2	fan	air	the idea is the heatsink removes the heat from the cpu and the fan blasts the heatsink with the surrounding air cooling it down
+e1	e2	crash	meteor	the crash has been caused by a meteor
+e1	e2	day	chaos	an ordinary day is thrown into chaos by an audacious crime
+e1	e2	body	muscle	the body is built up of many different things such as muscle and fat and water
+e1	e2	plantation	bananas	the house is set in a large garden or plantation of bananas, coconuts, limes, and other fruit trees, and a short distance off are the teachers' and students' houses
+e1	e2	coughing	suffocation	the man was on his knees, sdiraya neck with the rope and coughing from suffocation
+e1	e2	closure	pipe	the primary aim of the present invention is to provide a capless closure for a conventional fuel filler pipe
+e1	e2	extinction	deforestation	the south china tigers are verging on the brink on extinction from hunting and deforestation, and these magestic animals are so close to being gone forever
+e1	e2	leader	organization	matthew coon come is the leader of this organization
+e1	e2	students	assembly	hopefully the students went away from the assembly with a little more pride and respect for our veterans
+e1	e2	researchers	report	the researchers produced a report which has, literally, saved their jobs
+e1	e2	wings	duckling	flapping with his wings the duckling quacked for joy
+e1	e2	producers	produce	all of our producers rear produce within the new forest
+e1	e2	stethoscope	head	sensitive and robust, this active stethoscope features a small metal and rubber button head with a preamped pvdf film sensor inside
+e1	e2	congress	baboons	the council hall stank like a congress of baboons
+e1	e2	patient	coma	the patient has been placed into a drug induced coma
+e1	e2	evacuation	accident	the environmental and health consequences of the evacuation after the chernobyl accident
+e1	e2	sleeve	coil	the handpiece contains a primary coil and the sleeve encloses a secondary coil, which are inductively coupled together so that electromagnetic energy can be transferred between them
+e1	e2	tension	muscles	relaxation involves concentration and slow, deep breathing to release tension from muscles and relieve pain
+e1	e2	news	plane	dr. legome discussed the hospital's response to the news that a plane had crashed into a river
+e1	e2	letter	dispute	the letter contained details on the dispute
+e1	e2	paint	aluminium	the paint is going away from the small aluminium at the bottom and at the top of the keyboard
+e1	e2	speech	child labour	this included writing an account of their character and a speech on the subject of child labour
+e1	e2	laptop	processor	the laptop includes a 1.6ghz intel processor, presumably with the usual 945gse northbridge and ich7m southbridge, 1gb of ram, and a 2.5-inch, 160gb hard disk drive
+e1	e2	nature	disarray	recent global warming has thrown nature into disarray
+e1	e2	tension	fighting	comedy was employed in a cathartic role against the tension, fear and grief caused by the fighting
+e1	e2	stress	battles	since 1972, when jewish settler organizations were successful in falsely registering the land with the israeli land registrar, the family have suffered the stress and anxiety caused by the constant legal battles involved in fighting for the right to stay in the homes in which many of them were born
+e1	e2	convicts	guards	the fleeing convicts were picked out of the darkness by the watchful prison guards
+e1	e2	business	letter	there are a number of fairly standard conventions when framing a business letter that it is important to observe
+e1	e2	letter	instructions	the letter contains instructions for completion, and encloses a blank copy of the assurance of compliance
+e1	e2	book	debate	this book has been the topic of considerable heated debate, but it is not the intention of this reviewer to enter into this public argument
+e1	e2	paragraphs	ideas	the next paragraphs introduce some simple ideas from weighted digraph analysis
+e1	e2	bait	frig	the bait got out from under the frig
+e1	e2	garden	window box	one way to have a garden in the country is in a window box
+e1	e2	portion	spectrum	the deepest portion of the photosphere is the source of a continuous spectrum
+e1	e2	calendar	saints	a calendar of saints forms a way of organising a liturgical year on the finely-granulated level of days by assigning each day to association with a saint
+e1	e2	devastation	fire	all thirty of the patches sewn into the cloth in 1534 by the poor clare nuns to repair the devastation caused by the 1532 fire were removed
+e1	e2	cocaine	suitcase	the cocaine was in a suitcase that had arrived on a flight from mexico
+e1	e2	apparatus	vessel	the plasma processing apparatus produces a plasma in a vessel and processes samples using the plasma
+e1	e2	sketch	ideas	he wrote out a sketch setting out his basic ideas on transmutation of species
+e1	e2	business	ferrets	rhys and frost, two of my business of four ferrets, love to go outside on their leashes
+e1	e2	funds	schemes	the funds are invested into renewable energy schemes
+e1	e2	court	rule	the court instead achieved the desired flexibility using a harmless error rule
+e1	e2	article	book	this 80 page article was extracted from the book: new model of the universe, by p. d. ouspensky
+e1	e2	test	exam	an aids test is added to the physical exam
+e1	e2	guide	issues	this guide outlines the issues to consider before submitting your junior reporter pieces
+e1	e2	firm	report	the marketing research firm reeased a recent report saying the number of americans watching online video has more than tripled in the last 5 years
+e1	e2	joint problems	osteoarthitis	joint problems are caused by osteoarthitis (degenerative joint disease), subluxations, sprains, intervertebral disc
+e1	e2	lactoferrin	blood	enteric-formulated lactoferrin was more effectively transported into the blood
+e1	e2	examination	head	the examination started at the head
+e1	e2	scientists	warning	scientists responsible for analysing the seizures have given a warning that traffickers are turning to hospital x-ray equipment and laboratory supplies as an illicit source of radioactive material
+e1	e2	money	safe	the money was locked in a safe on the premises
+e1	e2	flame	turnip	this flame was put inside a hollowed-out turnip to keep it glowing
+e1	e2	tutorial	musical theory	it is a tutorial by mark levine that aims to summarise the musical theory, including jazz harmony, required by an aspiring jazz pianist
+e1	e2	necklace	chain	this adorable necklace is made with fine silver plated chain and is 20" long
+e1	e2	corps	giraffes	we did spot a few elephants, cape buffaloes, and warthogs, when we got so close we could actually count the warts on their faces, but our best shots were of the corps of giraffes, who towered over us at over eighteen feet tall and weighed in excess of 2,000 pounds
+e1	e2	photos	journal	an actress's nude photos have been leaked to a local journal
+e1	e2	destruction	war	he created and advocated "flower power,"a strategy in which antiwar demonstrators promoted positive values like peace and love to dramatize their opposition to the destruction and death caused by the war in vietnam
+e1	e2	facts	legal proceeding	it is a document that recites facts pertinent to a legal proceeding
+e1	e2	train	station	he took the most convenient way to go to lausanne: using a train from the railway station located at the airport
+e1	e2	troops	region	pentagon moves the troops into the middle eastern region
+e1	e2	trip	dotterel	for wader enthusiasts each spring provides an opportunity to discover a trip of dotterel
+e1	e2	stone	pot	a stone was put inside a freshly made pot, then it was pressed against the metal
+e1	e2	cognac	bottle	the cognac was in a bottle from which the label, if it ever had one, had long since vanished
+e1	e2	memories	days	a rustic cottage and farm yard buildings give memories from bygone days
+e1	e2	project	state	it is an ongoing academic project by social scientists to assess the state of sociocultural, moral, religious, and political values of different cultures around the world
+e1	e2	leader	police	an assam rebel leader was handed over to the police
+e1	e2	chickens	box	the two four-legged chickens were in a box under a heat lamp, a temporary lodging until a more spacious cage was available
+e1	e2	colony	rabbits	greene monitored a colony of rabbits over a long period of time (8-10 years)
+e1	e2	oil painting	frame	the arts minister eagerly put this famous oil painting into a cultural frame
+e1	e2	covey	grouse	on one occasion we had an excellent opportunity of watching a small covey of willow grouse, almost as pure white as the snow upon which they were running
+e1	e2	injury	person	i've suffered from an injury that has been caused by the negligence of another person, and i've filed an injury claim
+e1	e2	train	tunnel	some part of the train was inside a tunnel and the remaining on the ramp
+e1	e2	words	curate	the words flowed from the imagination of a modest curate
+e1	e2	shaman	herbs	the shaman cured him with herbs
+e1	e2	pod	dolphins	in a marine park on the coast of hawaii's oahu in the 1990s a small pod of bottlenose dolphins turned these bubble-rings into their own art form
+e1	e2	song	group	the ultravox song, with its faint allusions to the crumbling hapsburg empire, was written by a group that never set foot in vienna
+e1	e2	rat	cell	the clever house rat is going to get away from a cell
+e1	e2	recovery	tsunami	the un team for recovery after the tsunami in india nominated the who
+e1	e2	pocket	robe	the boy places the bell in the pocket of his robe and all the children watch as santa takes off into the night for his annual deliveries
+e1	e2	poet	poems	the poet's sizable oeuvre includes very little prose but more than 500 published poems
+e1	e2	veto	president	the line-item veto is the best tool the president has to rein in excessive spending
+e1	e2	rabble	appetites	the prerogative of reason lies very low, perpetually overpowered by the rabble of appetites, passions, and opinions
+e1	e2	science fiction	roles	feminist science fiction tends to deal with women's roles in society
+e1	e2	motet	idea	the motet grows from a short, sparse germinal idea in which the intervals of the tone, semitone and augmented fourth predominate
+e1	e2	method	step	the method comprises the step of administering approximately 5 25 ml of silver composition, one to five times a day orally until there was a response
+e1	e2	floods	rains	a mother carries her children inside a public school used as an evacuation center for victims of the floods caused by the continuous rains of typhoon ketsana, in the town of tanay, rizal east of manila september 28, 2009
+e1	e2	umpire	game	the umpire in the game of serina williams and martinez sanchez was true
+e1	e2	physicist	term	why exactly the physicist came up with the term "black hole" i'm not sure of, but you might be able to find out in his autobiography
+e1	e2	brigade	guards	it was in this background that the brigade of the guards was raised in 1949
+e1	e2	buses	airport	express buses depart the airport every 1 hour from 6.00 until 1.00
+e1	e2	predisposition	diseases	unfortunately, you also inherited predisposition to certain diseases
+e1	e2	run	poultry	we just finished our last run of pasture poultry for the year
+e1	e2	sketch	sleeve	they packed the sketch into a thick stiff cardboard sleeve so that it wouldn't get bent
+e1	e2	software	developer	she met her british husband, martin stamp, a software developer, in 1983, and with him felt that she finally belonged
+e1	e2	bag	items	the bag was full of electronic and game items, and fled the scene possibly in a black gmc envoy
+e1	e2	beam	emission	the electron beam is generated by an explosive emission cathode
+e1	e2	book	library	the latter book i got out of storage from the university of north carolina library
+e1	e2	party	pledge	in 1993 the party won the governorship with a pledge to cut income taxes 30%
+e1	e2	legion	swordsmen	general lee is hourly expected, as if from heaven, with a legion of flaming swordsmen
+e1	e2	pressure	caisson	the high pressure inside acaisson presents health risks
+e1	e2	song	character	the song is featured in the 1990 film riff-raff, performed by the main female character
+e1	e2	book	author	those of us resolving to lead a lower-carbon life in 2010 could do worse than acquire a copy of prashant vaze's new book, the economical environmentalist, in which the author picks over the fine details of his life
+e1	e2	viruses	people	we all are spreading viruses to other people since we are not washing our hands well
+e1	e2	teacher	team	the class teacher is part of the school team, ensuring the unit is well integrated into the school, whilst still preserving the montessori character and method of education
+e1	e2	huddle	hens	she frowned as she glanced around at the huddle of hens, now in a tight pact gathered near azul
+e1	e2	president	bankruptcy	the president is running into bankruptcy
+e1	e2	cigars	humidor	after having been aged for several months to a year, the cigars were kept in a humidor; thus they tasted better
+e1	e2	talk	tricks	during her talk she related some of the tricks that orville liked to play on people
+e1	e2	horses	stud	in addition to this, subsidies are paid private individuals to keep horses of merit in the stud
+e1	e2	battalion	pikemen	the elector of saxony made up the battalion of 120 pikemen, or so-called men of double pay, and 180 musketeers
+e1	e2	metrosexuals	moisturizers	real metrosexuals use moisturizers
+e1	e2	legion	grenadiers	he had long thrown over the bismarck tradition, and for him and his emperor affairs in south-eastern europe have long been worth the bones of a legion of pomeranian grenadiers
+e1	e2	blonde	voice	a few of her tracks delve more into a pop-rock sound, and the petit blonde performs with a sweet, southern voice made for the genre
+e1	e2	meatballs	ground	in the movie, meatballs are dropped onto the ground
+e1	e2	producer	machinery	the partners were a producer of required machinery and a research institute
+e1	e2	instrument	vacuum chamber	the instrument was inside a vacuum chamber, and both piston and anvil were cooled with liquid nitrogen
+e1	e2	pact	effect	the gulf monetary union pact has come into effect
+e1	e2	metal	chamber	the molten metal was poured into an unheated chamber from an external melting container
+e1	e2	disappointment	audience	the paper reported a 'palpable sense of disappointment' from the audience
+e1	e2	profit	cancer research center	the exhibition profit was donated to a cancer research center
+e1	e2	treatment	disease	the team used the newly-developed nanoparticle to build therapies for treatment of individuals with cardiovascular disease
+e1	e2	seawater	ions	of course, the most common things in seawater, besides the hydrogen and oxygen that make up the water itself, are sodium and chloride ions, which are the components of common table salt and make ocean water taste salty to us
+e1	e2	tapir	hoof	the tapir hit the thick stem a few times with its hoof, tore off a piece of the bark and passed it to tasurinchi
+e1	e2	paper	staff	a paper co-authored by jrc staff entitled "plutonium-based superconductivity with a transition temperature above 18k" was published on 21 november in nature magazine
+e1	e2	holder	spiral	the glass tealight holder appears to float inside the metal spiral as it spins in the gentle breeze
+e1	e2	daughter	idea	my 8 year old daughter came up with an extremely good idea
+e1	e2	recipe	collection	diabetic peanut butter cookies recipe from the diabetic recipe collection at informationaboutdiabetes.com
+e1	e2	bible	desk drawer	i was sitting in the hotel room the other day and found the bible that was in the desk drawer, i got a few quotes that seemed good and expressed my feelings
+e1	e2	study	effects	the purpose of this article is to report the findings of a study on the effects of the federal truth-in-lending legislation
+e1	e2	sets	letters	sets are conventionally denoted with capital letters
+e1	e2	federation	associations	in many countries, the national association is a federation of various scout associations
+e1	e2	disorders	drinking	fetal alcohol spectrum disorders, or fasds, are caused by drinking alcohol during pregnancy
+e1	e2	musician	dulcimers	this musician and instrument maker makes dulcimers that meet his own demanding requirements as a player
+e1	e2	pineapple	wine	"lagrima del sol" is a pineapple wine made from 100% fresh pineapple juice produced in the only pineapple production region in japan
+e1	e2	release	surfaces	the release profiles were modified by delaying additional drug release from the press-coated surfaces
+e1	e2	beavers	canals	beavers also build canals to float build materials that are difficult to haul over land
+e1	e2	valves	heart	the job of the four heart valves is to make sure blood flows in one direction through the heart
+e1	e2	information	files	before databases appeared, the information on the computers was stored in files
+e1	e2	ointment	eyelid	then antibiotic ointment was put inside my lower eyelid and they patched my eye closed
+e1	e2	veins	leg	venous insufficiency ( a failure of the valves in the veins of the leg that causes congestion and slowing of blood circulation in the veins )
+e1	e2	water	crack	tony found that when he poured water into a crack in a rock sample and froze it, then allowed it to thaw, the crack was actually wider
+e1	e2	crash	rhinoceroses	we were crushed by a crash of rhinoceroses
+e1	e2	amount	charities	over the six years, this club donated a large amount of money to local children's charities and families
+e1	e2	bottle	kerosene	they lit a bottle full of kerosene and flung it over the gates before fleeing the scene
+e1	e2	suitcase	clothes	i had a suitcase with clothes in it
+e1	e2	room	hill	a room was dug from the side of a hill and the opening closed in by wood, earth, or fabric, such as the wagon's cover
+e1	e2	story	conquest	he had a wonderful story to tell of the conquest of a continent by a people through thrift, endurance, sacrifice and grit
+e1	e2	conference	debate	the conference started with the general debate at which heads of delegations are delivering their national statements
+e1	e2	measure	discussion	the chancellor confirmed that this measure was under discussion
+e1	e2	person	brakes	i dunno, i'm kinda leaning towards some props for the person that came up with brakes
+e1	e2	rain	downtown	wind driven rain has come into the downtown
+e1	e2	oil	flour	after 30 min, the oil was pressed from the flour on a small capacity hydraulic press
+e1	e2	stone	grinding	stone grinding is very technical
+e1	e2	statement	departure	newsted's statement revealed his departure was based on private and personal reasons
+e1	e2	junk mails	spam folder	junk mails were automatically put into a spam folder
+e1	e2	backpack	laptop computer	the backpack contained a laptop computer and a wallet with identification
+e1	e2	girl	community	on his blog theres a 2-part article about a girl who escaped from an amish community
+e1	e2	treasure trove	palaces	as well as the wildlife, india has a vast treasure trove of palaces, forts, temples, museums and bustling cities
+e1	e2	inventor	alternative	annie's the inventor of the astoundingly clever flip knit, a low tech, portable alternative to knitting videos
+e1	e2	nanotubes	cavity	carbon nanotubes introduced into the abdominal cavity of mice show asbestos-like pathogenicity
+e1	e2	award	scholar	the award has been given to the scholar who proved the mathematical theory
+e1	e2	measure	lectures	adam smith's first measure of fame was gained from a series of public lectures on rhetoric and belles lettres delivered in edinburgh from 1748 to 1751
+e1	e2	awards	projects	cip has been bestowing awards to honour planning projects
+e1	e2	motor	belt	the motor drives the blade using a belt rather than being directly connected like the portable models
+e1	e2	hilt	katana	the symbol appears on the hilt of the katana
+e1	e2	play	ambition	the main theme of the play is ambition and how it can destroy a courageous, trustworthy, noble man
+e1	e2	scars	burns	scars from burns happen when the entire depth of the skin is destroyed by heat
+e1	e2	factory	banduras	in 1950 the factory began to manufacture banduras, initially using the construction plans of chernihiv bandura maker
+e1	e2	power supply	power-pack	the 400 v power supply (unstabilized) was derived from a conventional power-pack with n-filter
+e1	e2	coalition	activities	to that end, the coalition has established some local recreational activities, including laser tag and paintball
+e1	e2	tail	shark	we noted the tail of the shark curved to its left side (away from the camera) and moving to its right side (towards the camera)
+e1	e2	drug	tubes	the fire drug was put inside of bamboo tubes and thrown in the fire to be ignited
+e1	e2	manna	pot	not only was the manna hidden in the golden pot, but this pot was hidden in the ark
+e1	e2	quarrel	administration	he then escalated a quarrel with austria and its german allies over the administration of these provinces into a war
+e1	e2	box cutter	book	he forgot the 9/11 style box cutter was hidden in the hollowed out book
+e1	e2	industry	backfill	the coal industry has been recycling the material into backfill and building materials such as cement
+e1	e2	deck	bus	views and camera angles from the upper deck of the bus are good - but it can get wet
+e1	e2	entrance	building	this close-up of the entrance shows the poor maintenance of the building
+e1	e2	photograph	hand	they were added to the photograph by an unknown hand after the picture had been circulating on the internet for several years
+e1	e2	speech	belief	he also used his speech to set out his belief that the country's "greatest challenge" was social breakdown
+e1	e2	tap	shower	in the rainy season, the tap of the bucket shower is closed
+e1	e2	phonograph	work	the phonograph was developed from work done on the telegraph and on the telephone
+e1	e2	scientists	music	scientists are turning to music to put across their messages: whether informing the public or campaigning
+e1	e2	artworks	view	they are massive artworks that reveal a wide, all-encompassing view of a particular subject, often a landscape, military battle, or historical event
+e1	e2	guns	bar	he has illegally carried guns into the bar
+e1	e2	worker	mask	the top photo shows a worker with a poorly fitting dust mask
+e1	e2	photos	weeks	here are some photos from a few weeks ago when i came out of the subway and stumbled across an amazing sighting
+e1	e2	shortages	riots	bread shortages and mounting poverty cause riots in nearby paris
+e1	e2	noise	quake	thursday afternoon the staff from the university of wisconsin-madison near lake mendota felt a shake and heard a noise like a boom which was triggered by an ice quake
+e1	e2	collective	organizations	indymedia is a collective of independent media organizations and hundreds of journalists offering grassroots, non-corporate coverage
+e1	e2	settlers	regions	the transcontinental railroad brought more settlers into the southern regions
+e1	e2	products	disuse	products have fallen into disuse
+e1	e2	package	belt bag	the package was contained in a red belt bag that a security guard found outside one burgundy plaza at around 7 a.m
+e1	e2	text	files	i entered text into several files one after the other
+e1	e2	man	body	a man was hidden in the body of the turk itself
+e1	e2	stories	life	it is a rural community and the stories narrate family life on a smallholding in the farming world
+e1	e2	lectures	thoughts	this book is a collection of his lectures and papers that summarised his thoughts on the philosophy of science
+e1	e2	generator	principle	the generator creates electricity using much the same principle as the alternator on your car (depending on the turbine type)
+e1	e2	driver	street	then the driver turned the car into a dark and narrow street and reduced his speed
+e1	e2	sord	mallards	they came flocking and honking into england like a sord of hungry mallards
+e1	e2	media	mixture	the israeli media treated the event with a mixture of derision and pity
+e1	e2	ties	era	the sino-u.s. joint statement takes the ties into a positive era
+e1	e2	coughing	smoking	chronic coughing from smoking increases the risk of developing a hernia
+e1	e2	oil	river	the ship leaked oil into brisbane river
+e1	e2	delays	governments	the delays are caused by local governments trying to wring more money out of the feder
+e1	e2	illness	bacteria	information about the foodborne illness caused by salmonella bacteria
+e1	e2	explanation	appendix	an explanation of that conclusion was set out in appendix
+e1	e2	poverty	migration	war and rural poverty cause mass migration of people and often simultaneous growth of informal development
+e1	e2	article	experiences	the article narrates baseball player terry pendleton's experiences of several baseball matches
+e1	e2	deposits	account	2 deposits have been put into my account
+e1	e2	blood	ewer	he spent that time slaughtering a young pig and carefully catching all its blood in a ewer
+e1	e2	company	segments	the company is migrating into profitable new segments
+e1	e2	system	glands	the endocrine system is composed of a number of glands
+e1	e2	tsunami	displacement	in sri lanka, the tsunami resulted in 31187 deaths, 4280 missing people, 23189 injured people, and the displacement of 545715 people
+e1	e2	egg	species	the chicken egg came from a different species
+e1	e2	formation	parties	in a recent emendation, formation of parties on religious basis has been strictly prohibited in egypt
+e1	e2	invasion force	planet	the genteel tranquility of victorian england is shattered by the arrival of an invasion force from the red planet
+e1	e2	letter	copy	the letter contains instructions for completion, and encloses a blank copy of the assurance of compliance
+e1	e2	boat	port	the boat departs from the port of thap lamu near the resort town of khao la
+e1	e2	containers	retail stores	we have delivered containers to retail stores for excess of inventory
+e1	e2	cooper	barrels	a cooper makes leak proof wooden barrels, tubs, and pails
+e1	e2	example	book	the example from the book is building a gwt based todo list with different categories, something which is actually quite handy to have
+e1	e2	aircraft	airport	the aircraft departed from boston's airport shortly after 8:00 am and was overtaken by a team of terrorists
+e1	e2	user	gestures	a user inputs spatio-temporal information intuitively by using gestures
+e1	e2	potter	pot	to oversimplify, in a village the potter makes a pot for the brewer and the brewer compensates the potter by giving him a certain amount of beer
+e1	e2	redcurrent	syrup	and for brunch, we had the cast iron pan ($20) as well as the banana pancakes with redcurrent syrup and caramelized bananas and walnuts ($13)
+e1	e2	train	station	we were arriving after the train had left the station
+e1	e2	brew	bottle	that brew was in a bottle and did not quite measure up to the altbier, perhaps because it was served ice cold, but was still worth trying
+e1	e2	water	kettle	i only put enough water in a kettle for just a single small cup of tea
+e1	e2	glue	place	we store the glue in a cool place
+e1	e2	guide	work	this is a clear and concise guide to the work of one of the twentieth century's most influential thinkers
+e1	e2	conditions	areas	wintry conditions are spreading into adjacent areas
+e1	e2	palm	oil	demand for palm oil, a vegetable oil present in many of the goods we buy, is contributing to the destruction of the world's most precious rainforest
+e1	e2	speech	practices	douglas was giving a speech addressing the harmful practices of the army corps of engineers
+e1	e2	cadre	musicians	in addition, we also build a meaningful cadre of various musicians who help us produce music on an on-going basis
+e1	e2	figure	results	this figure illustrates typical results of various operating parameters during these studies
+e1	e2	wall	experience	the aquarium wall was truly the best part of the experience here
+e1	e2	appellant	malice	the evidence was sufficient to authorize a rational trier of fact to conclude beyond a reasonable doubt that appellant had killed the victim with malice
+e1	e2	theme	science fiction	this theme has been covered in science fiction like star trek
+e1	e2	violinist	body	since leaving the bay area for brooklyn in 1999, the violinist has constructed a mind-bogglingly disparate body of work
+e1	e2	shot	wound	the shot caused a wound on the left side of the neck which bled profusely
+e1	e2	pace	asses	wilderness tour guides often maintain a pace of asses to carry the equipment necessary for camping
+e1	e2	method	steps	the method comprises the steps of heating a laminated sheet, and vacuum forming the heated sheet in the first vacuum mould component
+e1	e2	bug	garage	this bug flew into my garage
+e1	e2	family	village	the poor family went away from the village
+e1	e2	exhibition	qualities	this small photographic exhibition studies the linear qualities present through natural and man-created subjects
+e1	e2	infestation	fleas	in ancient egypt, the people in that civilization depilated their bodies to prevent infestation of fleas and lice
+e1	e2	mob	workers	corporate india is in shock after a mob of workers bludgeoned to death the chief executive who sacked them from a factory in a suburb of delhi
+e1	e2	staff	hospital	his tenure was marked by absolute discipline among the staff of the hospital
+e1	e2	brush	painter	the brush and the roller are the tools most readily associated with the painter
+e1	e2	novel	governor-general	hitchcock drew on a 20-year-old novel by the future governor-general of canada, john buchan
+e1	e2	flash drive	roms	this snes controller has a flash drive loaded with roms inside
+e1	e2	scientists	antiboitics	but scientists successfully treated the mice with broad-spectrum antiboitics
+e1	e2	pump	coupling	more particularly, the invention is a sealless pump that employs a magnetic coupling to drive the impeller
+e1	e2	probe	fragment	the probe was generated from an amplified dna fragment, using prd136 as the template
+e1	e2	restaurant	list	gordon ramsay's flagship restaurant has fallen out of an influential list of the top 50 restaurants in the world
+e1	e2	government	agency	the government established an independent agency which is to boost quality in higher education
+e1	e2	furniture	legs	they shop there for a huge selection of furniture and table legs, carved and turned furniture legs and feet, wood turnings and more
+e1	e2	passenger	photograph	halfway into the flight to la, a passenger took a photograph and the icy blue flash from the camera bounced momentarily across the dimly lit cabin
+e1	e2	mystery	energy	the ultimate mystery is the source of the energy itself
+e1	e2	teacher	literature	a teacher explores the various reactions and ideas by using literature
+e1	e2	ligature	performer	the ligature assists the performer in seeking a more responsive and free playing style
+e1	e2	tree	roots	tree roots also take nutrients and chemicals out of the soil and use them to produce what they need for the tree's growth, development, and repair
+e1	e2	composer	works	mozart's piano concertos are the composer's finest instrumental works
+e1	e2	man	submersible	a spanish man built a homemade submersible to carry cocaine
+e1	e2	family	inpatients	friends and family of inpatients at various hospitals and health care facilities are now able to send well wishes via email
+e1	e2	certificate	exemption	it is a certificate, declaring sales tax exemption, presented to a vendor when making a purchase for the agency
+e1	e2	inflammation	pain	the inflammation causes pain in the joint
+e1	e2	title	book	the title of the book gives you a sense of its breadth and scope
+e1	e2	teaching experience	anecdotes	much of his early teaching experience involves telling anecdotes about his childhood in ireland
+e1	e2	association	kits	helped by donations, the association has assembled 1,000 free kits, which include water, flashlights, battery-operated radios, spare batteries, an emergency preparedness booklet and emergency window placards
+e1	e2	property	expression	when a property is the source of a data binding expression, flex automatically copies the value of the source property to any destination property
+e1	e2	news	article	the breaking news from the article was that the first recorded use of the word gongoozler took place in the late 1800s in the book narrow boat by t.c. rolt
+e1	e2	plane	runway	he pulled back the stick gently until the plane lifted from the runway
+e1	e2	bomb	freezer	a bomb was found put inside a broken freezer which was set to be a table for sellers inside al-khalis city
+e1	e2	paddling	ducks	we have a paddling of muscovy ducks that hang by our door, this day the younger one was fighting the dominant male
+e1	e2	kids	place	the accused beat up the other kids who resultantly ran away from the place
+e1	e2	constitutes	plant	the major phytochemical constitutes of the plant are elephantopin, triterpenes, stigmasterol epifriedelinol and lupeol
+e1	e2	evangelist	news	the evangelist blasts the patrons with the news that they're going to hell, if they don't come to his meeting and get saved
+e1	e2	wall	youths	in dutch camping culture empty beer cases are saved and stacked up into a wall by youths
+e1	e2	teacher	umbrella	a lonely teacher finds a friend with the help of an umbrella
+e1	e2	dynamite	blasting	the dynamite used in blasting for the south island line had been stored at a depot in chung hom shan, near stanley
+e1	e2	player	next round	this player has moved to the next round
+e1	e2	radio wave	outer space	by now, our early radio wave is travelling into outer space
+e1	e2	author	blog	within a matter of months, tavi gevinson, the author of a blog called style rookie, was feted by designers
+e1	e2	valves	trumpet	the three valves of the trumpet add lengths of tubing to the instrument to lower the pitch
+e1	e2	list	call	the list was generated from an open call for nominations and prioritized based on factors including the age of the structure
+e1	e2	doctor	drill	doctor saves boy with a drill
+e1	e2	sensor	circle	the flux sensor moves a half circle around the filament in order to measure the spatial directivity of each heater
+e1	e2	film	industry	nonetheless, people in the film industry were sounding alarm bells by the end of the year
+e1	e2	equipment	country	my equipment was built in another country
+e1	e2	eruption	craters	a bed of ancient lava seemed to mark the commencement of the eruption from the craters of the great chain of the andes
+e1	e2	ancestors	rafts	their ancestors reached the island using bamboo rafts
+e1	e2	weapons	space	u.s. astronauts took weapons into space with them
+e1	e2	seat	truck	the loaded shotgun disappears from the seat of the truck after the fights in the casino
+e1	e2	storm	upwelling	the storm is generated by an upwelling of warmer air, similar to a terrestrial thunderhead
+e1	e2	word	race	the word 'latin' originates from an ancient race called the lats
+e1	e2	magazine	music	for 20 years the magazine has been dedicated to american old-time music
+e1	e2	socialist	party	there is in fact a socialist party in america and there are real socialists
+e1	e2	article	problems	he wrote an article, that pointed out factual problems in the work of new york times columnist and author david brooks
+e1	e2	title	quip	the english title is derived from a quip in the story, and works well enough
+e1	e2	league	codes	the annual residence league of various sport codes, the mini olympics held during the september break has proven very popular amongst our students
+e1	e2	religion	empire	it was in this period that the new religion spread into the empire
+e1	e2	flood	sea	light blue shows the additional extent of an extreme flood from rivers or the sea
+e1	e2	products	areas	the products of business entity within the export processing zone are shipped to non-bonded areas
+e1	e2	crush	passengers	within a little over a month from inception, schedules had to be expanded from 41 daily trips to 97 in an effort to meet the crush of passengers
+e1	e2	horde	believers	it serves only the self-serving purposes of the political parties; it provides them a faithful horde of believers
+e1	e2	bomb	region	hundreds of bomb have been dropped into the target region
+e1	e2	astronomer	telescope	the galileoscope is named after the italian astronomer, who first observed the heavens through a telescope 400 years ago
+e1	e2	methods	publication	the methods of almost all procedures were extensively described in an earlier publication
+e1	e2	man	shovel	there was a man with shovel and hoe
+e1	e2	course	interaction	the course studies in depth the complex interaction between issues of conflict, security and development
+e1	e2	communion	saints	the communion of saints (in latin, communio sanctorum) is the spiritual union of all christians living and the dead, those on earth, in heaven and, in catholic belief, in purgatory
+e1	e2	creditor	process	a certificated security for which the certificate has been surrendered to the issuer is reached by a creditor by legal process upon the issuer
+e1	e2	journal	use	steroid nation (tm) is an online journal looking at the use of anabolic steroids in sports, youth, and society
+e1	e2	explosion	crater	the explosion caused a crater on the ground and destroyed several stalls
+e1	e2	episode	video	the whole episode was documented on video and stills, but these have never come to light
+e1	e2	sound	structure	the sound came from a wooden structure two hundred yards away
+e1	e2	generations	future survival	the next two generations have departed into an uncertain future survival without mother
+e1	e2	ornaments	molds	the ornaments were blown into complicated, multi-piece molds
+e1	e2	saw	blades	there are many different types of saw blades, each of which is designed for a particular cut
+e1	e2	prisoner	tunnel	a year later, in september 1941, he and a fellow prisoner dug a tunnel from an incinerator to a point beyond the perimeter
+e1	e2	bench	magistrates	in this way he gathered materials for weekly epistles destined to enlighten some county town or some bench of rustic magistrates
+e1	e2	eyewitness	account	an eyewitness account to a turning point in the civil war, from the pen of a she-rebel chronicles not only a community's near destruction but also its endurance
+e1	e2	chain	saw	a chain saw is one of those tools that can be described thusly: when you need one, nothing else will really do
+e1	e2	applicant	school	the applicant graduated from an accredited school of dentistry
+e1	e2	garden	patches	the garden also comprises large natural patches of renosterveld fynbos and succulent karoo vegetation
+e1	e2	flu	fevers	colds and flu cause high fevers in babies and toddlers, but with the flu, the fever will last more than one or two days
+e1	e2	father	college	my father is going into college at his old age
+e1	e2	indicator	headset	when you press and hold k1 button for about 3 seconds, the green indicator of the headset flashes once every 3 seconds
+e1	e2	influenza	virus	during the first documented outbreak of human infections with h5n1, which occurred in hong kong in 1997, the 18 human cases coincided with an outbreak of highly pathogenic avian influenza, caused by a virtually identical virus, in poultry farms and live markets
+e1	e2	wrinkles	laughing	wrinkles from laughing is a good sign of a healthy, happy life
+e1	e2	map	safe	the map was locked in a safe in the clerk's office except when it was being viewed by someone in the presence of the clerk
+e1	e2	mechanism	bridge	the scum rake mechanism consists of a rotating bridge with attached skimmers, which are suitable for an effective removal of scum of various consistencies, even of a light, creamy consistency
+e1	e2	dray	squirrels	earlier, a dray of terrified ground squirrels ran for their lives as flames raced their way
+e1	e2	singer	outdoor stage	the singer arrived to the outdoor stage for rehearsal
+e1	e2	fear	robbers	he has fear from darkness, ghosts, robbers & being alone, of thunder, in the crowd, of death, of disease, of evil, that something may happen
+e1	e2	state	capital	the state was the source of capital, raw materials and labour
+e1	e2	asphalt	term	the word asphalt was derived from that term because of the lumps of gooey petroleum that were washed up on the lake shores from underwater seeps
+e1	e2	flock	ducks	several times a flock of wild ducks (anas superciliosd) flew over, evidently making their way to the more open water- ways several miles west
+e1	e2	debate	kiosks	entrepreneur creates a debate over 'amber alert' kiosks
+e1	e2	award	organization	the award was bestowed to the organization
+e1	e2	officer	apparatus	at 73 meters underwater, a petty officer reached the surface using his drager apparatus
+e1	e2	roof	building	the roof of the building was equipped with two helicopter landing pads that became vital during the fire
+e1	e2	bus	computer	what this type of memory does is it allows itself to sync with the cpu bus of the computer giving it the capability to run at higher clock speeds
+e1	e2	guide	world	this page is a guide to the floating world of cyberspace
+e1	e2	addition	scribe	there is a short addition by the scribe which matches that on the kirkham priory copy, above
+e1	e2	key	keyboard	she tried to find out what key on your keyboard fits your personalty
+e1	e2	methamphetamine	container	officer daniel testified that the methamphetamine was inside a glass container that was placed and sealed inside a "winnie the pooh" plastic container
+e1	e2	belief	determinism	adler's belief in human teleology was a radical departure from the "cause-and-effect" determinism of science at the beginning of the 20th century
+e1	e2	bungalow	barn	the bungalow was built inside a barn
+e1	e2	complex	poison	my apartment complex treated the yard with a poison to kill locusts
+e1	e2	astronauts	asteroid	nasa is sending astronauts to an asteroid
+e1	e2	bolt	door	to take the fragment of green material first, i found it caught in the bolt of the communicating door between that room and the adjoining one
+e1	e2	team	fifth place	the team has moved into fifth place in career scoring at nd
+e1	e2	exhibition	view	the exhibition displayed a historical view of video game development from early arcade games to the present
+e1	e2	object	nylon bag	the object was inside a nylon bag, and the blasting caps were inside a plastic case
+e1	e2	pieces	hutch	it is a wonderful way to show off your prized china pieces in a handsome china hutch
+e1	e2	constitution	leaders	it is unfortunate that the constitution was prepared by leaders of political parties and not legal experts
+e1	e2	musician	preparation	the musician also treated the wood with a preparation of borax in the manner of stradivari
+e1	e2	agarose	tray	she was pouring the hot agarose into the casting tray
+e1	e2	team	chemistry	the team then sequenced the captured dna with the gs flx titanium series chemistry
+e1	e2	president	university	the vice president for development is responsible to the president of the university for planning, coordinating and managing the gift procurement programs of the university
+e1	e2	students	violence	the students enforced it with violence
+e1	e2	worker	boxcar	accidentally, one worker was locked in a refrigerator boxcar, and the rest of the workmen left the site
+e1	e2	tempeh	soybeans	like tofu, tempeh is made from soybeans, but tempeh is a whole soybean product with different nutritional characteristics and textural qualities
+e1	e2	whirl	insects	godfrey and i, caught up in the whirl of insects, had become part of the forest, too
+e1	e2	abscess	infection	breast abscess is caused by infection of the engorged glandular system of the breasts
+e1	e2	study	evaluations	the study assessed the effectiveness of the world's fisheries management regimes using evaluations by nearly 1200 fisheries experts
+e1	e2	act	limitation	the act promotes efficiency through limitation of the copyright owner's available monetary damages
+e1	e2	bottle	testimony	as soon as the ceremony is done, the couple holds a bottle with love testimony in it and puts it into the ocean
+e1	e2	preforms	bottles	the preforms were blown into the bottles
+e1	e2	acetoin	filtrate	the acetoin was first distilled from the filtrate and subsequently oxidized to biacetyl
+e1	e2	fable	progress	this humorous fable illustrates the progress of education and gives valuable insights into how it could continue to develop in the decades to come
+e1	e2	technocrats	government	karzai brought more technocrats into his government
+e1	e2	basin	depression	the basin has sunk into a deep depression
+e1	e2	notification	names	this notification declares the names of plants, plant pests or carriers that are considered to be prohibited
+e1	e2	student	book	a student relaxes with a book in a cambridge park
+e1	e2	fox	fury	overcome with hunger, the fox tore into the carcass with a fury, sending feathers scattering every which way
+e1	e2	electrical short	fire	later on that same day, an electrical short at the farragut north station caused a fire on the tracks which shut down service three times over the course of the day
+e1	e2	batch	suitcase	that first batch of forgeries was in a suitcase and the two gentlemen that disappeared in the night were both japanese
+e1	e2	wriggle	worms	rachael, katie and chloe enjoy the wriggle of worms from the worm farms they built on an excursion to jells park in glen waverley
+e1	e2	events	dissolution	the events at the trial caused the dissolution of the communist league, and a general dampening of revolutionary activity
+e1	e2	bat	wings	the bat moves its wings like we move our fingers
+e1	e2	exhibition	dynamic connections	this exhibition looks at the dynamic connections that occurred from the mid-1960s to the mid-1970s with a display of early media works presented alongside related drawings, prints, and photographs
+e1	e2	contamination	residues	the contamination was caused by residues of the aromatic hydrocarbons
+e1	e2	asthma	narrowing	asthma is a disease of the respiratory system, which causes swelling and narrowing of the airways
+e1	e2	request	firm	a month ago a request arrived from an american environmental consulting firm
+e1	e2	invertebrate	halves	this invertebrate builds armor from coconut halves
+e1	e2	exhibit	designs	the exhibit features the winning designs in both the professional and student categories, as well as other outstanding entries
+e1	e2	hand	fingers	the disease most often starts in the palm of the hand at the base of the ring or small fingers
+e1	e2	memo	chairman	the purpose of this funding, a memo from the chairman of rj reynolds shows, was to "refute the criticisms against cigarettes"
+e1	e2	arm	chair	my hand was resting on the arm of the chair
+e1	e2	ride	sign	the ride starts at the large bryce canyon national park boundary sign on hwy 63
+e1	e2	farmer	hoe	one design shows a farmer with a hoe and reads "genuine dirt farmer descendant"
+e1	e2	meeting	influenza	the world health organization co-sponsored a meeting on avian influenza and human pandemic influenza
+e1	e2	air	lungs	the air was pressed from his lungs; it felt like millions of electrodes were attached to his neural system
+e1	e2	name	times	first found in old castile in the heart of spain, where the name originated in visigothic times
+e1	e2	imbalance	torque	the imbalance caused a torque on the moon that acted to synchronize its rotation with its orbit, so that one side is always facing the earth
+e1	e2	bombs	cars	pipe bombs have been thrown into two parked cars in londonderry
+e1	e2	timer	clock	no centralized timer exists, so the standard synchronizes all timers to the timer of the fastest-running clock in the bss
+e1	e2	rain	offers	today miguel cotto is receiving a rain of offers to keep fighting
+e1	e2	officer	college	the dean of the faculty is the chief academic officer of the college and has primary responsibility for matters of academic policy that affect the faculty and for the educational consequences of the academic budget
+e1	e2	body	traders	the core of the city state, regarded as a trading entity, is a body of specialized traders engaged in external trade
+e1	e2	studies	vegetation	those early studies were directed toward examining the spring vegetation green-up and subsequent summer and fall dry-down
+e1	e2	clique	acquaintances	in contrast, i first learned of steve's existence through an observation by a clique of bursley dorm acquaintances i used to dine with that same year
+e1	e2	statement	president	yet this signing statement issued by the president yesterday is the clearest signal yet that the administration wants to hold this option in reserve
+e1	e2	parameters	text	other parameters were as described in the text
+e1	e2	rookery	glossy ibis	this intermixed rookery of glossy ibis, herons, and egrets first established itself on sheffield island in 1961 with 28 nesting pairs
+e1	e2	fear	death	almost suddenly, i was overcome with an uncontrollable fear which was triggered by the death of my friend
+e1	e2	view	perspective	my view of how the brain works is rooted in an evolutionary perspective that moves from the fact that our mental life reflects the actions of many
+e1	e2	vehicles	city	212 vehicles were brought into this city under personal imports
+e1	e2	county	mailbox	the county replaces the mailbox with a standard metal mailbox acceptable for delivery of mail by the united states
+e1	e2	devastation	earthquake	among the first to survey the devastation caused by the april earthquake, the team discusses what they observed and learned from the damaged buildings
+e1	e2	fans	hiding	the hockey fans have gone into hiding
+e1	e2	chapters	book	the chapters included in the book are the "core" of this fundamental handbook on heterogeneous catalysis
+e1	e2	patents	algorithms	we have seen that many software patents covering well-known algorithms and techniques hinder the software industry in the united states of america and around the world
+e1	e2	statue	box	the statue was inside a bamboo box
+e1	e2	teeth	roots	many of the larger teeth in the back of your jaws have two or three roots
+e1	e2	rule	use	the same rule governs the use of the reversed and the monochrome versions of the logo
+e1	e2	album	band	the eighth and finest album by this heady band from baltimore revels in the joy of musical experimentation and sonic surprise
+e1	e2	dean	faculty	the dean of the faculty, rajiv vohra, is a senior member of the university's academic administration and is directly responsible for the recruitment, retention and development of university faculty, working closely with the dean of medicine and biological sciences, who has those responsibilities within the division of biology and medicine
+e1	e2	animal	bong	a man who tried to cool out his hyper cat by stuffing the animal into a boxlike homemade bong faces cruelty charges
+e1	e2	skirt	trunk	her split skirt was in a trunk of clothing that still hadn't arrived from washington, but she looked forward to the freedom
+e1	e2	grenade	canister	el salvador prison officials have detained a woman who was caught trying to smuggle a military grenade hidden inside a canister in her vagina during a jail visit
+e1	e2	yachts	harbor	eight yachts have arrived into the harbor
+e1	e2	ham	sandwich	the thick slab of spiced ham was the best part of this year's new breakfast sandwich; the salty meat was griddled to a crisp, nut-brown sear, and it outshone the surrounding egg, cheese, and bun
+e1	e2	arrangements	demonstrator	here are the amazing arrangements from this months demonstrator, fantastic, brilliant and stunning
+e1	e2	cavalry	cuirassiers	cavalry consisted of cuirassiers, dragoons and chevauxlegers
+e1	e2	escape	bottle	the only escape i had now was in a bottle
+e1	e2	emails	mail box	new emails arrive into my mail box every 1 min; this includes a lot of spam
+e1	e2	wares	potter	the first native tea wares were those made in the early thirteenth century by the potter to-shiro at his kiln in seto, aichi prefecture
+e1	e2	water	straw-bales	the drain was only half way through the bale wall, so when it stormed, the water poured right into the straw-bales
+e1	e2	crocodile	snout	the crocodile has a lump on his snout
+e1	e2	author	book	questions about pullman's plans for new his dark materials' books reveal that the author has just finished a short book
+e1	e2	cough syrup	bottle	the cough syrup was in a bottle on a shelf in the kitchen
+e1	e2	cartridges	printer	i have inserted various cartridges into that old printer, but still the printer is not working
+e1	e2	irritants	coughing	scientists have revealed how environmental irritants such as air pollution and cigarette smoke which cause coughing in people
+e1	e2	wine	carton	when i first arrived in italy i was amazed to find that they sell wine in a carton
+e1	e2	ammonia	plant	at one time, most of europe's ammonia was produced from the hydro plant at vemork, via the electrolysis route
+e1	e2	speech	problems	his speech was a summary of known problems
+e1	e2	blisters	antibodies	the blisters are caused by antibodies against desmogleins (dsgs), which are glycoproteins present in the junctions between skin cells
+e1	e2	book	slipcase	additional colors were screen printed and the book was enclosed in a mock alligator slipcase
+e1	e2	water	ewer	aretus fetched water from the house in a ewer that had a flower pattern on it
+e1	e2	block	fishermen	policemen were seen breaking up a road block put up by fishermen
+e1	e2	athlete	stance	the athlete starts in the three-point stance, and explodes out 5 yards to his right
+e1	e2	resource	results	it is a free online resource documenting pennsylvania political election results dating back to 1796
+e1	e2	gold	quartz tube	one ounce of pure gold was sealed in a quartz tube and a section of 5-mm inside diameter quartz tube was sealed on the quartz-gold tube
+e1	e2	man	stone	the second man, who struck him with a paving stone, was accordingly discharged
+e1	e2	world	life	the world we live in is rooted in an infinite life
+e1	e2	chocolates	acne	chocolates, junk food, dirty skin, and stress cause acne
+e1	e2	gunshot	forearm	there were two wounds on the surface and one was the exit wound of the gunshot from the victim's left forearm
+e1	e2	emperor	decree	in 1792, the emperor issued a 29-point decree which appeared to tighten qing control over tibet
+e1	e2	box	braces	the first box that arrived at shirley shupp's door was filled with braces to help with her arthritis
+e1	e2	coughing	allergies	i ended up going to the doctor, although it was just coughing from allergies
+e1	e2	disturbance	overpopulation	three times (every 1200 years), the gods were distressed by the disturbance from human overpopulation
+e1	e2	pillar	bridge	four people died after their vehicle crashed into the support pillar of an overhead bridge in cheras
+e1	e2	announcement	stir	the announcement of the game caused a stir on the web yesterday, with the weekly standard launching a protest campaign encouraging readers to e-mail microsoft and t-enterprise, the out-of-its-depth company that had hired actual gitmo detainee moazzam begg as a consultant on the game
+e1	e2	protein	cancer	the fat and cholesterol cause heart disease; the animal protein causes cancer
+e1	e2	wheat	whisky	uk-based master of malt stocks the finest straight wheat whisky
+e1	e2	stern	boat	he got an idea of the depth of the shear layer by observing the extent of the sideways turbulence at the stern of the boat
+e1	e2	firm	head	an investment firm co-founded by the head of the obama administration's auto task force is under scrutiny in an investigation into what authorities allege was a pay-to-play scheme involving the new york state pension fund
+e1	e2	electrode	top	the second gold electrode was pressed from the top onto the pellet by a screw in order to ensure optimum contact
+e1	e2	confederacy	clans	in about 985 the seljuk clan split off from the bulk of the tokuz-oghuz, a confederacy of nine clans long settled between the aral and caspian seas, and set up camp on the right bank of the lower syr darya (jaxartes), in the direction of jend, near kzyl orda in present day south-central kazakhstan where they were converted to islam
+e1	e2	communists	wall	in berlin, the communists threw up a wall of barbed wire and stone to block the exit of freedom-seeking germans
+e1	e2	criticism	religion	the revealer is an online journal of media criticism related to the subject of religion in the press
+e1	e2	formation	dragoons	this elite formation comprised of several regiments: lifeguard dragoons, lifeguard uhlans, lifeguard hussars, and lifeguard cossacks
+e1	e2	guard	look	the guard did his job with a scowling look on his face
+e1	e2	deformation	filling	a method for computing the deformation of the crust caused by the filling of large lakes
+e1	e2	headaches	allergies	i had been constipated for over 30 years, had significant sleep requirements (average 9+ hours a night), and had recurring headaches from fatigue and allergies
+e1	e2	constable	ravens	a constable of ravens is stationed at the tower of london
+e1	e2	pin	grenade	third, the user places his non-dominant index finger in the pin of the grenade while maintaining a firm grasp on the body of the grenade
+e1	e2	breakdown	war	social breakdown and poverty caused by civil war in several african countries has caused further increases in the rate of prostitution in those countries
+e1	e2	wizard	interface	advanced xml converter has a wizard driven interface for converting xml files into html, csv, dbf and xls formats with ease
+e1	e2	technical terms	glossary section	the technical terms are defined in the glossary section of this document
+e1	e2	remark	person	instead of sounding self-centered, the remark came from a person who is confused and unaccustomed to anything but personal success
+e1	e2	bill	commerce	a congressman from the state of texas, presented a bill regulating interstate commerce carried on railways
+e1	e2	artery	arch	the opening lay just below the exit of the left subclavian artery from the arch
+e1	e2	magazine	life	new york is a weekly magazine concerned with the life, culture, politics, and style of new york city
+e1	e2	craftsperson	representation	a model maker is a professional craftsperson who creates a 3-dimensional representation of a design or concept
+e1	e2	drug	matrix	as the initial drug-loading was increased, the drug release from the matrix was decreased
+e1	e2	claim	quarters	we accepted the claim that issued forth from the usual quarters
+e1	e2	press release	studio	the full press release from the studio is pasted at the bottom of this post
+e1	e2	hunger	unrest	since hunger and poverty cause violence and unrest, the solution must be found in other than military action
+e1	e2	ulcers	infectious agent	however, recent research demonstrates that most ulcers of the duodenum are caused by an infectious agent named helicobacter pylori or h. pylori
+e1	e2	political science	government	the discipline of political science revolves around government, public policy and ethics, foreign politics, law and judicial process
+e1	e2	states	counties	the states are divided into smaller counties
+e1	e2	products	defendant	all of the products grown by the defendant are grown either under glass or in special plots of ground
+e1	e2	waves	nausea	the sound waves cause disorientation and nausea
+e1	e2	house	garage	this house has a super-sized garage, but i guess this is a super-sized house
+e1	e2	water	hole	instead i again poured water into the hole and again water came dripping down in the place
+e1	e2	speech	conversation	the speech was about a conversation i had with my daughter
+e1	e2	product	house	i already posted the product to your house last friday
+e1	e2	deck	cards	the chaplain noticed one soldier looking at a a deck of cards
+e1	e2	fire	accident	she had left her notebook out on the fire escape by accident
+e1	e2	profits	inflation	mobil is now turning to fine art as a way of protecting some of its huge profits from inflation
+e1	e2	team	insulation	yesterday the team recycled 200kg of unwanted knitting wool into insulation
+e1	e2	sparrows	wall	the little sparrows have flown into the wall
+e1	e2	stand	gang violence	a city takes a stand against gang violence
+e1	e2	commissioner	officers	the deputy commissioner is assisted by a number of officers belonging to uttar pradesh civil service and other uttar pradesh
+e1	e2	area	pen	the area selected easily accommodated a pen that was 16 by 24 inches
+e1	e2	guns	safe	my guns are locked in a safe and have trigger locks on them
+e1	e2	author	book	a preface (pronounced "preffus") is an introduction to a book written by the author of the book
+e1	e2	brew	tank	dispenser models hold the brew in a heated tank; you fill your cup by pressing it against the dispenser lever
+e1	e2	orchard	cherries	an orchard of ripe black cherries, blueberries and plums join together in seamless harmony
+e1	e2	boredom	violence	we already know ignorance, heat, boredom, greed and poverty cause violence even in the u.s
+e1	e2	steps	ladder	the ladder shield comprises a rigid yet slightly flexible shell of plastic which is sized and shaped to fit around the front and sides of the ladder so as to block access to the steps on the ladder
+e1	e2	wheat	beer	a filtered wheat beer, sunshine offers a crisp, refreshing alternative to heavier-bodied heffe-weizens
+e1	e2	couple	clowns	then he had richard weixler, one of radio's quiz kids, talk about the animals and for no apparent reason presented a couple of circus clowns
+e1	e2	children	relatives	the injured children were handed over to their relatives in mannaar
+e1	e2	verses	nature	the poem consists of short verses reflecting on nature and travel through the landscape
+e1	e2	struggle	disturbance	the struggle with the door and the oiler caused a disturbance on the ship
+e1	e2	computer company	problems	the computer company is running into density scaling problems
+e1	e2	trio	blaze	the trio lit the blaze in a reserve behind combine street about 6.40pm and ran off
+e1	e2	information	public domain	he was releasing information into the public domain without understanding what that was
+e1	e2	fish	liver	fish without the pyloric ceca have digestive enzyme production in the liver and pancreas
+e1	e2	incidents	injuries	the industry only reports incidents that have resulted in serious physical injuries, and reporting is left up to the cruise line with no oversight
+e1	e2	wind	fire	this time, though, they left the fire unattended and the wind caused nearby leaves to catch fire, spreading 14 feet to the building
+e1	e2	visitor	stars	the day the earth stood still envisions the arrival of a wise and high-minded visitor from the stars
+e1	e2	name	article	the vehicle's name was leaked in a financial times article published on august 31, and this evening, several photos and more information about the concept were published online
+e1	e2	thugs	behaviour	i just looked at how people in fact protected even the thugs from mob behaviour today in tehran
+e1	e2	complication	irradiation	the complication arose from the light irradiation
+e1	e2	body	knowledge	the ends sought by education are to train the mind into the habit of clear and accurate thinking, to accumulate a body of useful and necessary knowledge, and to acquire correct habits of conduct and behavior
+e1	e2	drippings	sauerkraut	since the chops were brown, the chef drained the drippings into the sauerkraut
+e1	e2	women	style	along the way the women developed a distinctive style, noted for its lively improvisations and geometric simplicity
+e1	e2	word	term	in many languages, other than english, the word is derived from a germanic term akin to "backboard", from the same roots as english "back" and "board"
+e1	e2	hiring	beers	hiring in a down economy with the help of some beers proved successful
+e1	e2	error	tags	the error was caused by the illegal embedded code tags
+e1	e2	novels	questions	both novels tackle with political questions in a direct manner
+e1	e2	steroids	hypertension	liver plays key role in how steroids cause diabetes and hypertension
+e1	e2	name	chatrooms	the name was leaked in chatrooms as people gave clues as to who it is and some also said his name
+e1	e2	anti-crime rap	mobiles	anti-crime rap is sent to mobiles
+e1	e2	universe	heroes	the movie is a nice escape, taking viewers into a self-contained universe of costumed heroes and exotic settings
+e1	e2	figurine	cake	a small ceramic figurine of a baby was hidden in the cake
+e1	e2	winds	moisture	the winds are caused by moisture, originating off the pacific coast, cooling as they climb the western slopes, and then rapidly warming as they drop down the eastern side of the mountains
+e1	e2	drag	atmosphere	the drag caused by the earth's atmosphere works against a rocket or a water molecule
+e1	e2	endometriosis	infertility	endometriosis is the cause of pelvic pain (dysmenorrhea, dyspareunia) and infertility in more than 35% of women of reproductive age
+e1	e2	flooding	clogging	most of the flooding has been caused by the clogging of drains
+e1	e2	food	animal	the food is an illegally imported product of animal origin
+e1	e2	beginning	documents	the beginning of the bbc's wartime role is also explored through documents and photographs dating back to 1935
+e1	e2	garment	factory	a multiple goal model structure is formulated for a garment factory based on the objectives of the company including minimisation of lateness
+e1	e2	fragment	gene	sequence analysis showed that the fragment was generated from an intron-containing thymosin b15 gene
+e1	e2	performance	company	the evening's performance was a great production by a first-class company - and not expensive
+e1	e2	game	conies	the survey further refers to a 'game of conies,' and a lodge and coney warren, in the tenure of richard hopgood by lease from richard gifford
+e1	e2	firefighters	horror	at the public inquiry into the disaster firefighters described the horror that faced them when they arrived at the scene of the paddington rail crash
+e1	e2	sections	quantitative methods	the sections of the book pertaining to quantitative methods are written clearly and contain more detail than usually is found in similar books
+e1	e2	chairman	college	the members of committee of the program are formed by the chairman of the college and the chairman of each department
+e1	e2	tip	brush	touch the tip of the brush on the paper and turn it to the opposite direction, the left a bit, as you begin writing
+e1	e2	leader	organization	and they learned that lenin was the leader of that organization
+e1	e2	suitcase	suitcase	they went into a big walk-in closet where there was a suitcase with another locked suitcase in it
+e1	e2	rabbits	hutch	the rabbits are unhappy when left alone in a hutch in the garden, as they need company
+e1	e2	polynucleotide	species	in a further embodiment the polynucleotide is derived from an angiosperm species
+e1	e2	couple	weeks	the first couple of weeks at palm have been a whirlwind
+e1	e2	method	scholar	it is a method discovered by a japanese scholar, mikao usui, around 1890
+e1	e2	references	numbers	references to the hearing transcript are denoted by volume and page numbers
+e1	e2	skydivers	island	skydivers are dropped into the island
+e1	e2	events	blogs	personal stories were shared and events on the islands were documented through the islanders' blogs
+e1	e2	egg	female	an egg is a round or oval cell laid by the female of any number of different species
+e1	e2	teacher	school	taking time for introductions and a brief tour of the building helps the pre-service teacher feel part of the school and aids the important transition from college student. include the pre-service teacher on staff mailing list and in staff workshops and social functions
+e1	e2	products	overseas	now we deliver all products to overseas
+e1	e2	director	footage	the director shot some additional footage
+e1	e2	site	network	this site is part of newsquest's audited local newspaper network
+e1	e2	boat	port	it has several chalet to stay over night and the boat leaves from the port twice a day: 10:00 am and 17:00 pm
+e1	e2	manufacturer	parts	the manufacturer assembles the order using parts supplied by his preferred supplier, and ships the order to the retailer
+e1	e2	conference	pluralism	the three themes for the conference were pluralism, sustainability and innovation
+e1	e2	lioness	grief	the lioness drank the poisoned water out of grief for the loss of her daughter
+e1	e2	caveats	e-mail	the data is still preliminary and comes with the caveats outlined in mark's original e-mail
+e1	e2	wolfpack	u-boats	on 23 april 1945, the hunter-killer group, operating as a combined force against a large wolfpack of u-boats, spotted a partially submerged submarine but could not locate it after it dived
+e1	e2	group	shovels	the group dug into the ground with their ceremonial shovels
+e1	e2	players	stadium	husseys sent their key players to the stadium for the decisive game
+e1	e2	sample	powder	the sample was pressed from powder into a platelet with about 10 mm thickness, which was cut into a rectangle and put on the platinum leads
+e1	e2	maze	catacombs	eventually, the player descends into a maze of catacombs and a "fake y2"
+e1	e2	slope	line	and from the slope of the line we compute the amount of time which has passed since the pool of matter became separated into individual objects
+e1	e2	squirrel	shirt	a squirrel popped out of a woman's shirt when she was interviewed
+e1	e2	umbrella	frame	the umbrella frame is provided with a movable yoke at the upper end and a stationary yoke at an intermediate point
+e1	e2	film	salesman	manos: the hands of fate is a low-budget horror film made by el paso fertilizer salesman hal p. warren
+e1	e2	casket	ring	a few days before the service, tom burris had thrown into karen's casket his wedding ring
